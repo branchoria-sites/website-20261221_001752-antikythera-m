@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "l5-20261220-s4-antikythera",
+    "identity_source": "legacy_job_id",
+    "network": "unassigned",
+    "title": "Antikythera Mechanism",
+    "canonical_url": "",
+    "description": "Practical guides on Antikythera Mechanism, organized for fast browsing and comparison.",
+    "primary_focus_id": "history",
+    "focus_ids": [
+      "history",
+      "science",
+      "technology"
+    ],
+    "primary_topic_ids": [],
+    "primary_subject_ids": [
+      "subject:antikythera-mechanism"
+    ]
+  },
+  "release_id": "release-ef7a77a95362ce9fc4d0",
+  "previous_release_id": "release-ef7a77a95362ce9fc4d0",
+  "generated_at": "2026-12-20T23:18:35Z",
+  "entity_entrypoints": [
+    {
+      "entity_id": "subject:antikythera-mechanism",
+      "page_id": "l5-20261220-s4-antikythera:page:1f528861663158313f7fa84c",
+      "role": "canonical_subject_entrypoint"
+    }
+  ],
+  "pages": [
+    {
+      "id": "l5-20261220-s4-antikythera:page:1f528861663158313f7fa84c",
+      "logical_id": "the-antikythera-mechanism-bfc5fa",
+      "identity_source": "article_manifest",
+      "canonical_url": "/how-the-antikythera-fragments-reveal-an/",
+      "title": "How the Antikythera Fragments Reveal an Ancient Astronomical Computer",
+      "summary": "The Antikythera mechanism is a hand-powered bronze geared calculator made in the Greek world around 150–100 BCE (before the Common Era) and recovered in 1901 from a shipwreck off the Greek island of Antikythera.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "the-antikythera-mechanism"
+      ],
+      "entities": [],
+      "entity_ids": [
+        "subject:antikythera-mechanism"
+      ],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:025013dbcbe0ba853cfdefb51c4d8d9d4c8c8f778a3c988c352aa7fa28353d74",
+      "reconciliation_fingerprint": "sha256:8212ceccd14571621def9130aa4f0864ff12fc60cc131e16bb1dd4d4bb94e11b",
+      "updated_at": "2026-12-20T23:15:03Z",
+      "primary_entity_ids": [
+        "subject:antikythera-mechanism"
+      ],
+      "entity_entrypoint_ids": [
+        "subject:antikythera-mechanism"
+      ]
+    },
+    {
+      "id": "l5-20261220-s4-antikythera:page:7b9b523fad6f2f10eefcb9b8",
+      "logical_id": "the-antikythera-mechanism-bfc5fa-antikythera-discovery-scans-004467",
+      "identity_source": "article_manifest",
+      "canonical_url": "/discovery-and-scans/",
+      "title": "Discovery and Scans",
+      "summary": "The wreck find arrived as a corroded lump, and later X-ray and CT studies revealed the gear teeth and inscriptions inside it.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l5-20261220-s4-antikythera:page:1f528861663158313f7fa84c"
+      },
+      "tags": [
+        "the-antikythera-mechanism",
+        "discovery-and-scans"
+      ],
+      "entities": [],
+      "entity_ids": [
+        "subject:antikythera-mechanism"
+      ],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:c9be1b9ee1e977e68e6d53afc3d3a42b7c7d23a88e66e34c8fa3657bc89d381e",
+      "reconciliation_fingerprint": "sha256:941c907d840d8bb029a5afb086b07f7cb0aa24954c207252cbf198bac1aad90f",
+      "updated_at": "2026-12-20T23:15:12Z",
+      "contextual_entity_ids": [
+        "subject:antikythera-mechanism"
+      ]
+    },
+    {
+      "id": "l5-20261220-s4-antikythera:page:087faee312bdc678e93568e1",
+      "logical_id": "the-antikythera-mechanism-bfc5fa-antikythera-gears-dials-02d9b8",
+      "identity_source": "article_manifest",
+      "canonical_url": "/gears-and-dials/",
+      "title": "Gears and Dials",
+      "summary": "A hand-cranked bronze gear train drove dials for the Metonic calendar, Saros eclipse cycle, Olympiad, Callippic cycle and lunar anomaly.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l5-20261220-s4-antikythera:page:1f528861663158313f7fa84c"
+      },
+      "tags": [
+        "the-antikythera-mechanism",
+        "gears-and-dials"
+      ],
+      "entities": [],
+      "entity_ids": [
+        "subject:antikythera-mechanism"
+      ],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:d4234ebb376dca518cd1deced94fad7f351237b927c901614db7763c339d3a1e",
+      "reconciliation_fingerprint": "sha256:36785d5a7481540838daae21e0a9f66bd92d4cab6c1061d0647eb0c7cb31d64e",
+      "updated_at": "2026-12-20T23:15:07Z",
+      "contextual_entity_ids": [
+        "subject:antikythera-mechanism"
+      ]
+    },
+    {
+      "id": "l5-20261220-s4-antikythera:page:17e3d0efdeda4dc9e02686fd",
+      "logical_id": "the-antikythera-mechanism-bfc5fa-antikythera-reconstructions-makers-e74c81",
+      "identity_source": "article_manifest",
+      "canonical_url": "/reconstruction-debates/",
+      "title": "Reconstruction Debates",
+      "summary": "Freeth, Wright and other scholars have proposed different gear plans, while claims about Archimedes, Hipparchos or Rhodes remain speculation.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l5-20261220-s4-antikythera:page:1f528861663158313f7fa84c"
+      },
+      "tags": [
+        "the-antikythera-mechanism",
+        "reconstruction-debates"
+      ],
+      "entities": [],
+      "entity_ids": [
+        "subject:antikythera-mechanism"
+      ],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:9fa41bac67b69769210cc823be85a5274d859c7b15c60bbb38fff52d2a50120f",
+      "reconciliation_fingerprint": "sha256:f81d4ff4e8985cce3ddf332f77dbfbbda762138c2921ed63ac57471ada38f637",
+      "updated_at": "2026-12-20T23:15:12Z",
+      "contextual_entity_ids": [
+        "subject:antikythera-mechanism"
+      ]
+    },
+    {
+      "id": "l5-20261220-s4-antikythera:page:7db576a1f874e309441820e8",
+      "logical_id": "the-antikythera-mechanism-bfc5fa:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "/the-antikythera-mechanism/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of The Antikythera Mechanism, covering Discovery and Scans, Gears and Dials and Reconstruction Debates.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l5-20261220-s4-antikythera:page:1f528861663158313f7fa84c"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [
+        "subject:antikythera-mechanism"
+      ],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:cfbf55e528d9b27150bfb900bac000f4e0e5e3bee244370478e1749cb090ec66",
+      "reconciliation_fingerprint": "sha256:56dc4a58f25adbe9b232dfa9555ebcf03d65e10ea70a6b816dad950daff073c1",
+      "updated_at": "2026-12-20",
+      "contextual_entity_ids": [
+        "subject:antikythera-mechanism"
+      ]
+    }
+  ]
+}

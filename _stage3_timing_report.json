@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "page_count": 4,
+  "total_page_seconds": 56.1568,
+  "average_page_seconds": 14.0392,
+  "phase_totals_seconds": {
+    "media_svg": 40.7884,
+    "monetization": 13.7643,
+    "content_assembly": 0.7321,
+    "quality_write": 0.5232,
+    "preparation": 0.1424,
+    "internal_links": 0.1058,
+    "content_cleanup_final": 0.0863,
+    "youtube": 0.0121,
+    "content_cleanup_initial": 0.0021
+  },
+  "slowest_pages": [
+    {
+      "base_name": "The_Antikythera_mechanism_bfc5fa",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 18.2501,
+      "phases": {
+        "preparation": 0.0346,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0343,
+        "content_cleanup_final": 0.0242,
+        "media_svg": 10.196,
+        "youtube": 0.0035,
+        "content_assembly": 0.2177,
+        "monetization": 7.5961,
+        "quality_write": 0.1432
+      }
+    },
+    {
+      "base_name": "The_Antikythera_mechanism_bfc5fa_antikythera_gears_dials_02d9b8",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.7241,
+      "phases": {
+        "preparation": 0.0349,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.027,
+        "content_cleanup_final": 0.0205,
+        "media_svg": 10.2598,
+        "youtube": 0.0027,
+        "content_assembly": 0.1879,
+        "monetization": 3.0535,
+        "quality_write": 0.1373
+      }
+    },
+    {
+      "base_name": "The_Antikythera_mechanism_bfc5fa_antikythera_discovery_scans_004467",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.1913,
+      "phases": {
+        "preparation": 0.0315,
+        "content_cleanup_initial": 0.0008,
+        "internal_links": 0.0255,
+        "content_cleanup_final": 0.0177,
+        "media_svg": 9.7622,
+        "youtube": 0.0035,
+        "content_assembly": 0.1734,
+        "monetization": 3.0578,
+        "quality_write": 0.1189
+      }
+    },
+    {
+      "base_name": "The_Antikythera_mechanism_bfc5fa_antikythera_reconstructions_makers_e74c81",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 10.9913,
+      "phases": {
+        "preparation": 0.0414,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.019,
+        "content_cleanup_final": 0.0239,
+        "media_svg": 10.5704,
+        "youtube": 0.0024,
+        "content_assembly": 0.1531,
+        "monetization": 0.0569,
+        "quality_write": 0.1238
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "The_Antikythera_mechanism_bfc5fa_antikythera_gears_dials_02d9b8",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.7241,
+      "phases": {
+        "preparation": 0.0349,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.027,
+        "content_cleanup_final": 0.0205,
+        "media_svg": 10.2598,
+        "youtube": 0.0027,
+        "content_assembly": 0.1879,
+        "monetization": 3.0535,
+        "quality_write": 0.1373
+      }
+    },
+    {
+      "base_name": "The_Antikythera_mechanism_bfc5fa",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 18.2501,
+      "phases": {
+        "preparation": 0.0346,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0343,
+        "content_cleanup_final": 0.0242,
+        "media_svg": 10.196,
+        "youtube": 0.0035,
+        "content_assembly": 0.2177,
+        "monetization": 7.5961,
+        "quality_write": 0.1432
+      }
+    },
+    {
+      "base_name": "The_Antikythera_mechanism_bfc5fa_antikythera_discovery_scans_004467",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.1913,
+      "phases": {
+        "preparation": 0.0315,
+        "content_cleanup_initial": 0.0008,
+        "internal_links": 0.0255,
+        "content_cleanup_final": 0.0177,
+        "media_svg": 9.7622,
+        "youtube": 0.0035,
+        "content_assembly": 0.1734,
+        "monetization": 3.0578,
+        "quality_write": 0.1189
+      }
+    },
+    {
+      "base_name": "The_Antikythera_mechanism_bfc5fa_antikythera_reconstructions_makers_e74c81",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 10.9913,
+      "phases": {
+        "preparation": 0.0414,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.019,
+        "content_cleanup_final": 0.0239,
+        "media_svg": 10.5704,
+        "youtube": 0.0024,
+        "content_assembly": 0.1531,
+        "monetization": 0.0569,
+        "quality_write": 0.1238
+      }
+    }
+  ],
+  "timed_pages": 4,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": true,
+    "mode": "process",
+    "worker_count": 3,
+    "workers_raw": "auto",
+    "max_workers": 3,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 4,
+    "reused_pages": 0,
+    "rebuilt_pages": 4,
+    "error_pages": 0,
+    "page_work_wall_seconds": 33.8288,
+    "rebuilt_pages_per_minute": 7.0945,
+    "queued_rebuild_pages_per_minute": 7.0945,
+    "apparent_page_work_speedup": 1.66,
+    "youtube_cache_prepare": {
+      "entries": 0,
+      "updated": false,
+      "elapsed_seconds": 0.0002
+    },
+    "process_worker_diagnostics": {
+      "completed_pages": 4,
+      "successful_pages": 4,
+      "failed_pages": 0,
+      "worker_summary": {
+        "56440": {
+          "pages": 2,
+          "successes": 2,
+          "failures": 0,
+          "total_worker_seconds": 24.7276,
+          "max_worker_seconds": 13.7309,
+          "last_base_name": "The_Antikythera_mechanism_bfc5fa_antikythera_reconstructions_makers_e74c81"
+        },
+        "29448": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 18.2564,
+          "max_worker_seconds": 18.2564,
+          "last_base_name": "The_Antikythera_mechanism_bfc5fa"
+        },
+        "47652": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 13.1969,
+          "max_worker_seconds": 13.1969,
+          "last_base_name": "The_Antikythera_mechanism_bfc5fa_antikythera_discovery_scans_004467"
+        }
+      },
+      "slowest_worker_pages": [
+        {
+          "base_name": "The_Antikythera_mechanism_bfc5fa",
+          "level": 1,
+          "success": true,
+          "worker_pid": 29448,
+          "worker_duration_seconds": 18.2564,
+          "total_seconds": 18.2501,
+          "worker_started_at_utc": "2026-12-20T23:18:05.194551Z",
+          "worker_finished_at_utc": "2026-12-20T23:18:23.444685Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "The_Antikythera_mechanism_bfc5fa_antikythera_gears_dials_02d9b8",
+          "level": 2,
+          "success": true,
+          "worker_pid": 56440,
+          "worker_duration_seconds": 13.7309,
+          "total_seconds": 13.7241,
+          "worker_started_at_utc": "2026-12-20T23:18:09.653637Z",
+          "worker_finished_at_utc": "2026-12-20T23:18:23.377816Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "The_Antikythera_mechanism_bfc5fa_antikythera_discovery_scans_004467",
+          "level": 2,
+          "success": true,
+          "worker_pid": 47652,
+          "worker_duration_seconds": 13.1969,
+          "total_seconds": 13.1913,
+          "worker_started_at_utc": "2026-12-20T23:18:14.412360Z",
+          "worker_finished_at_utc": "2026-12-20T23:18:27.603721Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "The_Antikythera_mechanism_bfc5fa_antikythera_reconstructions_makers_e74c81",
+          "level": 2,
+          "success": true,
+          "worker_pid": 56440,
+          "worker_duration_seconds": 10.9967,
+          "total_seconds": 10.9913,
+          "worker_started_at_utc": "2026-12-20T23:18:23.384868Z",
+          "worker_finished_at_utc": "2026-12-20T23:18:34.376176Z",
+          "result_merge_seconds": 0.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "brand_config_error": "",
+ "brand_name": "Antikythera Mechanism",
+ "brand_tokens_searched": [
+  "antikythera",
+  "mechanism"
+ ],
+ "full_phrase_match_count": 6,
+ "generated_at": "2026-12-20T23:19:02",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...s-reveal-an/' | relative_url }}\" title=\"antikythera mechanism\" aria-label=\"open page: antikythera mec...\"; pages/The_Antikythera_mechanism_bfc5fa.md: \"...le-branch-link-heading\">how much of the antikythera mechanism is still reconstructed?</span></a></li>...\"; pages/The_Antikythera_mechanism_bfc5fa_antikythera_discovery_scans_004467.md: \"...le-branch-link-heading\">how much of the antikythera mechanism is still reconstructed?</span></a></li>...\"; pages/The_Antikythera_mechanism_bfc5fa_antikythera_gears_dials_02d9b8.md: \"...le-branch-link-heading\">how much of the antikythera mechanism is still reconstructed?</span></a></li>...\"; pages/The_Antikythera_mechanism_bfc5fa_antikythera_reconstructions_makers_e74c81.md: \"...class=\"article-branch-link-heading\">the antikythera mechanism: all topics</span></a></li> </ul>...\"; +1 more",
+ "page_sources_scanned": 6,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 0,
+ "verdict": "coherent",
+ "warning": false
+}

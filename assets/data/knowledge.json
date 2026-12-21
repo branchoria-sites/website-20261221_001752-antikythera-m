@@ -1,0 +1,1887 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 5,
+ "source_count": 28,
+ "pages": [
+  {
+   "url": "/how-the-antikythera-fragments-reveal-an/",
+   "title": "How the Antikythera Fragments Reveal an Ancient Astronomical Computer",
+   "description": "The Antikythera mechanism is a hand-powered bronze geared calculator made in the Greek world around 150–100 BCE (before the Common Era) and recovered in 1901...",
+   "word_count": 1419,
+   "section_count": 9,
+   "sections": [
+    {
+     "level": 2,
+     "text": "A shipwreck find and a corroded puzzle"
+    },
+    {
+     "level": 2,
+     "text": "[How X-rays and]({{ 'discovery-and-scans/' | relative_url }}) CT turned a lump into a gear train"
+    },
+    {
+     "level": 2,
+     "text": "What the dials and gears actually calculated"
+    },
+    {
+     "level": 3,
+     "text": "Calendars, cycles and the Games"
+    },
+    {
+     "level": 3,
+     "text": "The pin-and-slot device and the Moon’s uneven speed"
+    },
+    {
+     "level": 2,
+     "text": "Where the reconstructions disagree"
+    },
+    {
+     "level": 2,
+     "text": "Maker claims: Archimedes, Hipparchos and Rhodes"
+    },
+    {
+     "level": 2,
+     "text": "Original, replica and what a visitor is seeing"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 40,
+   "unique_sources": 8,
+   "modality_counts": {
+    "statement": 53,
+    "inference": 5,
+    "disputed": 1,
+    "speculation": 2,
+    "reported_fact": 1
+   }
+  },
+  {
+   "url": "/discovery-and-scans/",
+   "title": "How X Rays and CT Unlocked the Antikythera Fragments",
+   "description": "The wreck find arrived as a corroded lump, and later X-ray and CT studies revealed the gear teeth and inscriptions inside it.",
+   "word_count": 1117,
+   "section_count": 6,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The wreck find was a corroded object, not a ready-made machine"
+    },
+    {
+     "level": 2,
+     "text": "Early X-rays showed that a gear train survived inside the crust"
+    },
+    {
+     "level": 2,
+     "text": "CT turned hidden layers into countable evidence"
+    },
+    {
+     "level": 2,
+     "text": "What inscriptions and surviving teeth can — and cannot — prove"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 22,
+   "unique_sources": 6,
+   "modality_counts": {
+    "inference": 5,
+    "statement": 41,
+    "reported_fact": 1,
+    "disputed": 1
+   }
+  },
+  {
+   "url": "/gears-and-dials/",
+   "title": "What the Antikythera Gears Calculated About the Sky",
+   "description": "A hand-cranked bronze gear train drove dials for the Metonic calendar, Saros eclipse cycle, Olympiad, Callippic cycle and lunar anomaly.",
+   "word_count": 1197,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "One crank drove several linked gear trains"
+    },
+    {
+     "level": 2,
+     "text": "Why the Metonic and Callippic scales needed two calendars"
+    },
+    {
+     "level": 2,
+     "text": "The Olympiad display put Greek civic time on the machine"
+    },
+    {
+     "level": 2,
+     "text": "The Saros dial turned a 223-month cycle into eclipse prediction"
+    },
+    {
+     "level": 2,
+     "text": "The pin-and-slot device modelled the Moon’s uneven speed"
+    },
+    {
+     "level": 2,
+     "text": "What the ratios prove, and where reconstruction begins"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 50,
+   "unique_sources": 4,
+   "modality_counts": {
+    "statement": 44,
+    "disputed": 1,
+    "inference": 3,
+    "speculation": 1
+   }
+  },
+  {
+   "url": "/reconstruction-debates/",
+   "title": "How Much of the Antikythera Mechanism Is Still Reconstructed?",
+   "description": "Freeth, Wright and other scholars have proposed different gear plans, while claims about Archimedes, Hipparchos or Rhodes remain speculation.",
+   "word_count": 1566,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "A dispute whose sources for this pass did not help"
+    },
+    {
+     "level": 2,
+     "text": "Where the Freeth and Wright gear schemes diverge"
+    },
+    {
+     "level": 2,
+     "text": "What CT evidence can and cannot settle"
+    },
+    {
+     "level": 2,
+     "text": "Archimedes, Hipparchos or Rhodes: testing the maker claims"
+    },
+    {
+     "level": 2,
+     "text": "Replicas test mechanics, not history"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 11,
+   "unique_sources": 11,
+   "modality_counts": {
+    "inference": 11,
+    "statement": 57,
+    "speculation": 2,
+    "reported_fact": 2,
+    "disputed": 2
+   }
+  },
+  {
+   "url": "/the-antikythera-mechanism/contents/",
+   "title": "The Antikythera Mechanism: All Topics",
+   "description": "Guide to sub-topic pages of The Antikythera Mechanism, covering Discovery",
+   "word_count": 49,
+   "section_count": 1,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Explore Topics in The Antikythera Mechanism"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 2
+   }
+  }
+ ],
+ "sources": [
+  {
+   "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 30
+  },
+  {
+   "href": "https://doi.org/10.22323/1.170.0018",
+   "label": "Building the Cosmos in the Antikythera Mechanism — Proceedings of Science. https://doi.org/10.22323/1.170.0018. Accessed December 20, 2026",
+   "domain": "doi.org",
+   "cited_by": 17
+  },
+  {
+   "href": "https://doi.org/10.22323/1.170.0022",
+   "label": "X-ray Tomography of the Antikythera Mechanism — PoS. https://doi.org/10.22323/1.170.0022. Accessed December 20, 2026",
+   "domain": "doi.org",
+   "cited_by": 11
+  },
+  {
+   "href": "http://hdl.handle.net/1903/17429",
+   "label": "The Antikythera Mechanism: Timepiece of the Ancient World — DRUM, University of Maryland. http://hdl.handle.net/1903/17429. Accessed December 20, 2026",
+   "domain": "hdl.handle.net",
+   "cited_by": 11
+  },
+  {
+   "href": "https://openalex.org/W2172176758",
+   "label": "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism — OpenAlex. https://openalex.org/W2172176758. Accessed December 20, 2026",
+   "domain": "openalex.org",
+   "cited_by": 9
+  },
+  {
+   "href": "https://doi.org/10.1038/s41598-021-84310-w",
+   "label": "A Model of the Cosmos in the ancient Greek Antikythera Mechanism — Scientific Reports. https://doi.org/10.1038/s41598-021-84310-w. Accessed December 20, 2026",
+   "domain": "doi.org",
+   "cited_by": 7
+  },
+  {
+   "href": "https://doi.org/10.1016/j.rineng.2025.108632",
+   "label": "New reconstruction designs based on the Re-decrypt calendar dial on the front plate of Antikythera mechanism — Results in Engineering. https://doi.org/10.1016/j.rineng.2025.108632. Accessed December 20, 2026",
+   "domain": "doi.org",
+   "cited_by": 6
+  },
+  {
+   "href": "https://doi.org/10.22323/1.170.0038",
+   "label": "The Antikythera Mechanism and the Public Face of Hellenistic Science — PoS. https://doi.org/10.22323/1.170.0038. Accessed December 20, 2026",
+   "domain": "doi.org",
+   "cited_by": 4
+  },
+  {
+   "href": "https://openalex.org/W2000679769",
+   "label": "The Antikythera Mechanism reconsidered — OpenAlex. https://openalex.org/W2000679769. Accessed December 20, 2026",
+   "domain": "openalex.org",
+   "cited_by": 3
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Michael_T._Wright_%28curator%29",
+   "label": "Michael T. Wright (curator) — Wikipedia. https://en.wikipedia.org/wiki/Michael_T._Wright_%28curator%29. Accessed December 20, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 3
+  },
+  {
+   "href": "https://doi.org/10.1093/gao/9781884446054.article.t2080436",
+   "label": "Antikythera shipwreck — Grove Art Online. https://doi.org/10.1093/gao/9781884446054.article.t2080436. Accessed December 20, 2026",
+   "domain": "doi.org",
+   "cited_by": 3
+  },
+  {
+   "href": "https://openalex.org/W2009291523",
+   "label": "Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism — OpenAlex. https://openalex.org/W2009291523. Accessed December 20, 2026",
+   "domain": "openalex.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://doi.org/10.1163/1874-6772_seg_a62_202_210",
+   "label": "SEG 62-202-210. Antikythera. Inscriptions on objects in the Antikythera shipwreck — Brill. https://doi.org/10.1163/1874-6772_seg_a62_202_210. Accessed December 20, 2026",
+   "domain": "doi.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Antikythera",
+   "label": "Antikythera — Wikipedia. https://en.wikipedia.org/wiki/Antikythera. Accessed December 20, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Antikythera_wreck",
+   "label": "Antikythera wreck — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_wreck. Accessed December 20, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Archaeological_diving",
+   "label": "Archaeological diving — Wikipedia. https://en.wikipedia.org/wiki/Archaeological_diving. Accessed December 20, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/History_of_underwater_diving",
+   "label": "History of underwater diving — Wikipedia. https://en.wikipedia.org/wiki/History_of_underwater_diving. Accessed December 20, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://doi.org/10.5281/zenodo.24387247",
+   "label": "Why Didn't We Invent the Computer 300,000 Years Ago? — Zenodo. https://doi.org/10.5281/zenodo.24387247. Accessed December 20, 2026. Retrieved for this page; concerns a speculative essay on early computing and does not address the Antikythera mechanism",
+   "domain": "doi.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://doi.org/10.5281/zenodo.24231626",
+   "label": "The Species That Learned to Learn: From Biological Survival to Artificial Intelligence — Zenodo. https://doi.org/10.5281/zenodo.24231626. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism",
+   "domain": "doi.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://hal.science/hal-05327885",
+   "label": "Who Was the First to Formulate the Principle of Virtual Work? — HAL. https://hal.science/hal-05327885. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism",
+   "domain": "hal.science",
+   "cited_by": 1
+  },
+  {
+   "href": "https://doi.org/10.1017/9781108750479",
+   "label": "Care and Support Rights After Neoliberalism — Cambridge University Press. https://doi.org/10.1017/9781108750479. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism",
+   "domain": "doi.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://doi.org/10.4324/9781315502571",
+   "label": "Religion and Human Rights: Competing Claims? — Routledge. https://doi.org/10.4324/9781315502571. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism",
+   "domain": "doi.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://doi.org/10.1353/lar.2004.0015",
+   "label": "Competing Claims on Disputed Lands: The Complexity of Resource Tenure in the Nicaraguan Interior — Latin American Research Review. https://doi.org/10.1353/lar.2004.0015. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism",
+   "domain": "doi.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://doi.org/10.1016/j.geoforum.2016.02.015",
+   "label": "Contested hydrosocial territories and disputed water governance — Geoforum. https://doi.org/10.1016/j.geoforum.2016.02.015. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism",
+   "domain": "doi.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://doi.org/10.2307/jj.5371968.5",
+   "label": "The Political Economy of Competing Claims — JSTOR. https://doi.org/10.2307/jj.5371968.5. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism",
+   "domain": "doi.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://doi.org/10.1332/23978821y2024d000000032",
+   "label": "Care and Support Rights after Neoliberalism: Balancing Competing Claims through Policy and Law — International Journal of Care and Caring. https://doi.org/10.1332/23978821y2024d000000032. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism",
+   "domain": "doi.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://doi.org/10.4324/9781410604316-16",
+   "label": "Competing Claims About Competing Knowledge Claims — Routledge. https://doi.org/10.4324/9781410604316-16. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism",
+   "domain": "doi.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://doi.org/10.1163/ej.9789004162648.i-308.29",
+   "label": "African cities: Competing claims on urban land — Brill. https://doi.org/10.1163/ej.9789004162648.i-308.29. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism",
+   "domain": "doi.org",
+   "cited_by": 1
+  }
+ ],
+ "claims": [
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "The wreck itself dates to the first century BCE, though the mechanism may have been older than the ship that carried it. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Antikythera",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera — Wikipedia. https://en.wikipedia.org/wiki/Antikythera. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_wreck",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera wreck — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_wreck. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "What reached the National Archaeological Museum in Athens was not a recognisable instrument but a set of encrusted, corroded fragments, some still carrying traces of gear teeth and inscriptions. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "Different assumptions about missing parts can produce different working machines. Source details in endnotes. Source details in endnotes.",
+   "modality": "inference",
+   "markers": [
+    1,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://openalex.org/W2000679769",
+     "domain": "openalex.org",
+     "label": "The Antikythera Mechanism reconsidered — OpenAlex. https://openalex.org/W2000679769. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "Early examination ran from 1902 to 1905, and in 1902 the archaeologist Valerios Stais recognised a gear embedded in the material. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "In the 1970s, Derek de Solla Price and Charalampos Karakalos used X-rays to look inside the fragments; later, in the 2000s, CT scanning gave researchers a much clearer view of internal teeth, layers and inscriptions without dismantling the object. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://openalex.org/W2172176758",
+     "domain": "openalex.org",
+     "label": "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism — OpenAlex. https://openalex.org/W2172176758. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "It presented a CT-based reconstruction of the gearwork and inscriptions, including a scheme with more than 30 surviving bronze gears and a clearer account of how the dials were driven. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://openalex.org/W2172176758",
+     "domain": "openalex.org",
+     "label": "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism — OpenAlex. https://openalex.org/W2172176758. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "The 2021 *Scientific Reports* paper “A Model of the Cosmos in the ancient Greek Antikythera Mechanism” proposed a further-developed model of the front display and gear arrangement, and it belongs to a wider run of *Scientific Reports* work on the mechanism in the 2010s and early 2020s. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://doi.org/10.1038/s41598-021-84310-w",
+     "domain": "doi.org",
+     "label": "A Model of the Cosmos in the ancient Greek Antikythera Mechanism — Scientific Reports. https://doi.org/10.1038/s41598-021-84310-w. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "The 2006 and 2021 models are best understood as evidence-led reconstructions, not as direct photographs of an intact machine. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    6,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://openalex.org/W2172176758",
+     "domain": "openalex.org",
+     "label": "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism — OpenAlex. https://openalex.org/W2172176758. Accessed December 20, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://doi.org/10.1038/s41598-021-84310-w",
+     "domain": "doi.org",
+     "label": "A Model of the Cosmos in the ancient Greek Antikythera Mechanism — Scientific Reports. https://doi.org/10.1038/s41598-021-84310-w. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "The best-supported displays include a Metonic calendar, a Saros eclipse cycle, an Olympiad display, a Callippic cycle and a representation of the Moon’s variable motion. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://openalex.org/W2009291523",
+     "domain": "openalex.org",
+     "label": "Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism — OpenAlex. https://openalex.org/W2009291523. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "The 2008 *Nature* paper “Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism” made the Olympiad and eclipse-prediction functions a central part of the scholarly picture. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://openalex.org/W2009291523",
+     "domain": "openalex.org",
+     "label": "Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism — OpenAlex. https://openalex.org/W2009291523. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "That is why a proposed arrangement can be tested: if the wheels do not produce the right ratios, the model fails even if it looks plausible. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://openalex.org/W2172176758",
+     "domain": "openalex.org",
+     "label": "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism — OpenAlex. https://openalex.org/W2172176758. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "Many reconstructions interpret this as a mechanical realisation of the lunar model associated with Hipparchos of Nicaea, and the phrase “Hipparchos gearing” is sometimes used for that arrangement. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://openalex.org/W2172176758",
+     "domain": "openalex.org",
+     "label": "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism — OpenAlex. https://openalex.org/W2172176758. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "The pin-and-slot device is one of the strongest pieces of evidence that the mechanism was meant to reproduce a specific astronomical model, not merely count days. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    6,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://openalex.org/W2172176758",
+     "domain": "openalex.org",
+     "label": "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism — OpenAlex. https://openalex.org/W2172176758. Accessed December 20, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://doi.org/10.1038/s41598-021-84310-w",
+     "domain": "doi.org",
+     "label": "A Model of the Cosmos in the ancient Greek Antikythera Mechanism — Scientific Reports. https://doi.org/10.1038/s41598-021-84310-w. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "There is broad agreement on the core picture: the Antikythera mechanism was a geared astronomical calculator with calendar and eclipse displays, and it used sophisticated mechanical devices including the pin-and-slot arrangement. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://openalex.org/W2172176758",
+     "domain": "openalex.org",
+     "label": "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism — OpenAlex. https://openalex.org/W2172176758. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "Michael Wright’s reconstruction is a well-known alternative to the Freeth team’s schemes, and the 2007 paper “The Antikythera Mechanism reconsidered” is part of that debate. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://en.wikipedia.org/wiki/Michael_T._Wright_%28curator%29",
+     "domain": "en.wikipedia.org",
+     "label": "Michael T. Wright (curator) — Wikipedia. https://en.wikipedia.org/wiki/Michael_T._Wright_%28curator%29. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://openalex.org/W2000679769",
+     "domain": "openalex.org",
+     "label": "The Antikythera Mechanism reconsidered — OpenAlex. https://openalex.org/W2000679769. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "The literature associated with Freeth, Jones, Wright, Carman and Edmunds has disputed gear counts, the arrangement of the front display, the exact role of some dials and [how much of]({{ 'reconstruction-debates/' | relative_url }}) the surviving evidence can bear the weight of a full reconstruction. Source details in endnotes. Source details in endnotes. Source details in endnotes.",
+   "modality": "disputed",
+   "markers": [
+    1,
+    5,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://openalex.org/W2000679769",
+     "domain": "openalex.org",
+     "label": "The Antikythera Mechanism reconsidered — OpenAlex. https://openalex.org/W2000679769. Accessed December 20, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://doi.org/10.1038/s41598-021-84310-w",
+     "domain": "doi.org",
+     "label": "A Model of the Cosmos in the ancient Greek Antikythera Mechanism — Scientific Reports. https://doi.org/10.1038/s41598-021-84310-w. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "The 2021 *Scientific Reports* model is the most prominent recent attempt to integrate the evidence into a “cosmos” display, but it should still be labelled a reconstruction. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://doi.org/10.1038/s41598-021-84310-w",
+     "domain": "doi.org",
+     "label": "A Model of the Cosmos in the ancient Greek Antikythera Mechanism — Scientific Reports. https://doi.org/10.1038/s41598-021-84310-w. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "The surviving fragments do not settle every question, and a working replica can demonstrate that a proposed scheme is mechanically possible without proving that it is the scheme the ancient maker used. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://en.wikipedia.org/wiki/Michael_T._Wright_%28curator%29",
+     "domain": "en.wikipedia.org",
+     "label": "Michael T. Wright (curator) — Wikipedia. https://en.wikipedia.org/wiki/Michael_T._Wright_%28curator%29. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "Suggested contexts include an Archimedes school, Hipparchos and a workshop on Rhodes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "Claims that Archimedes or Hipparchos built the object should be treated as speculation, not as settled history. Source details in endnotes. Source details in endnotes.",
+   "modality": "speculation",
+   "markers": [
+    1,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://openalex.org/W2172176758",
+     "domain": "openalex.org",
+     "label": "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism — OpenAlex. https://openalex.org/W2172176758. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "The original fragments are held by the National Archaeological Museum in Athens. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "They show how a proposed gear train could work; they do not replace the artefact. Source details in endnotes. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    4,
+    6,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://en.wikipedia.org/wiki/Michael_T._Wright_%28curator%29",
+     "domain": "en.wikipedia.org",
+     "label": "Michael T. Wright (curator) — Wikipedia. https://en.wikipedia.org/wiki/Michael_T._Wright_%28curator%29. Accessed December 20, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://openalex.org/W2172176758",
+     "domain": "openalex.org",
+     "label": "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism — OpenAlex. https://openalex.org/W2172176758. Accessed December 20, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://doi.org/10.1038/s41598-021-84310-w",
+     "domain": "doi.org",
+     "label": "A Model of the Cosmos in the ancient Greek Antikythera Mechanism — Scientific Reports. https://doi.org/10.1038/s41598-021-84310-w. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/how-the-antikythera-fragments-reveal-an/",
+   "text": "The historical claim rests on the surviving fragments and the published reconstruction, not on the elegance of the replica. Source details in endnotes. Source details in endnotes.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://doi.org/10.1038/s41598-021-84310-w",
+     "domain": "doi.org",
+     "label": "A Model of the Cosmos in the ancient Greek Antikythera Mechanism — Scientific Reports. https://doi.org/10.1038/s41598-021-84310-w. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/discovery-and-scans/",
+   "text": "X-ray radiography in the 1970s and computed tomography (CT) in the 2000s supplied that missing visibility, revealing internal teeth, shafts and inscribed plates without dismantling the fragments. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    3,
+    11
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0022",
+     "domain": "doi.org",
+     "label": "X-ray Tomography of the Antikythera Mechanism — PoS. https://doi.org/10.22323/1.170.0022. Accessed December 20, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://doi.org/10.1093/gao/9781884446054.article.t2080436",
+     "domain": "doi.org",
+     "label": "Antikythera shipwreck — Grove Art Online. https://doi.org/10.1093/gao/9781884446054.article.t2080436. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/discovery-and-scans/",
+   "text": "It explains why later gear counts and reconstructions are evidence-led arguments rather than direct readings of an intact object. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0022",
+     "domain": "doi.org",
+     "label": "X-ray Tomography of the Antikythera Mechanism — PoS. https://doi.org/10.22323/1.170.0022. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://doi.org/10.22323/1.170.0038",
+     "domain": "doi.org",
+     "label": "The Antikythera Mechanism and the Public Face of Hellenistic Science — PoS. https://doi.org/10.22323/1.170.0038. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/discovery-and-scans/",
+   "text": "The Antikythera wreck is the find context: the mechanism was recovered with other cargo from a shipwreck off the island, and the surviving material is studied as an archaeological assemblage rather than as a complete machine. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://doi.org/10.1093/gao/9781884446054.article.t2080436",
+     "domain": "doi.org",
+     "label": "Antikythera shipwreck — Grove Art Online. https://doi.org/10.1093/gao/9781884446054.article.t2080436. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/discovery-and-scans/",
+   "text": "The recovery belongs to the early era of archaeological diving, when sponge divers supplied many Mediterranean finds, and the mechanism's later study is inseparable from that salvage context. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Archaeological_diving",
+     "domain": "en.wikipedia.org",
+     "label": "Archaeological diving — Wikipedia. https://en.wikipedia.org/wiki/Archaeological_diving. Accessed December 20, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/History_of_underwater_diving",
+     "domain": "en.wikipedia.org",
+     "label": "History of underwater diving — Wikipedia. https://en.wikipedia.org/wiki/History_of_underwater_diving. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/discovery-and-scans/",
+   "text": "The National Archaeological Museum in Athens holds the fragments. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://doi.org/10.1093/gao/9781884446054.article.t2080436",
+     "domain": "doi.org",
+     "label": "Antikythera shipwreck — Grove Art Online. https://doi.org/10.1093/gao/9781884446054.article.t2080436. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/discovery-and-scans/",
+   "text": "Bronze corrodes into thick encrustations, and the surviving pieces include plates, wheel fragments and traces of teeth rather than an exposed gear train. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0022",
+     "domain": "doi.org",
+     "label": "X-ray Tomography of the Antikythera Mechanism — PoS. https://doi.org/10.22323/1.170.0022. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/discovery-and-scans/",
+   "text": "Inscriptions found on objects from the wreck are a separate line of evidence, and they matter because written labels can identify functions that a corroded surface no longer shows. Source details in endnotes.",
+   "modality": "reported_fact",
+   "markers": [
+    12
+   ],
+   "refs": [
+    {
+     "marker": 12,
+     "href": "https://doi.org/10.1163/1874-6772_seg_a62_202_210",
+     "domain": "doi.org",
+     "label": "SEG 62-202-210. Antikythera. Inscriptions on objects in the Antikythera shipwreck — Brill. https://doi.org/10.1163/1874-6772_seg_a62_202_210. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/discovery-and-scans/",
+   "text": "Accounts of the mechanism's study place the first close examinations in the early twentieth century, with the recognition of a gear in the corroded material, and then a later phase of X-ray work in the 1970s. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://doi.org/10.22323/1.170.0038",
+     "domain": "doi.org",
+     "label": "The Antikythera Mechanism and the Public Face of Hellenistic Science — PoS. https://doi.org/10.22323/1.170.0038. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/discovery-and-scans/",
+   "text": "X-ray radiography works by passing radiation through the fragment: denser metal and less dense corrosion attenuate the beam differently, so internal teeth and shafts can appear on film even when the surface is unreadable. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0022",
+     "domain": "doi.org",
+     "label": "X-ray Tomography of the Antikythera Mechanism — PoS. https://doi.org/10.22323/1.170.0022. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/discovery-and-scans/",
+   "text": "Radiographs are two-dimensional projections, so wheels at different depths can overlap; thick corrosion and irregular fragment shapes can obscure fine teeth; and a single view cannot easily separate layers of a stacked gear train. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0022",
+     "domain": "doi.org",
+     "label": "X-ray Tomography of the Antikythera Mechanism — PoS. https://doi.org/10.22323/1.170.0022. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/discovery-and-scans/",
+   "text": "Applied to the Antikythera fragments, it allowed researchers to inspect internal gear teeth, shafts, plates and inscriptions without physically opening the corroded material. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0022",
+     "domain": "doi.org",
+     "label": "X-ray Tomography of the Antikythera Mechanism — PoS. https://doi.org/10.22323/1.170.0022. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/discovery-and-scans/",
+   "text": "That is the technical step that made later gear-train reconstructions possible: the 2006 *Nature* study and subsequent *Scientific Reports* models rest on CT-derived visibility of surviving components, not on a dismantled original. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0022",
+     "domain": "doi.org",
+     "label": "X-ray Tomography of the Antikythera Mechanism — PoS. https://doi.org/10.22323/1.170.0022. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://doi.org/10.22323/1.170.0038",
+     "domain": "doi.org",
+     "label": "The Antikythera Mechanism and the Public Face of Hellenistic Science — PoS. https://doi.org/10.22323/1.170.0038. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/discovery-and-scans/",
+   "text": "The scans map density contrasts; interpreting them requires distinguishing bronze from corrosion, separating adjacent plates, and deciding what a fragmentary tooth profile implies about a missing wheel. Source details in endnotes.",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0022",
+     "domain": "doi.org",
+     "label": "X-ray Tomography of the Antikythera Mechanism — PoS. https://doi.org/10.22323/1.170.0022. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/discovery-and-scans/",
+   "text": "Surviving teeth are powerful evidence because they impose ratios: a gear with a given number of teeth turns at a predictable rate relative to its neighbour, and a proposed train must reproduce the calendar and astronomical cycles shown on the dials. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0022",
+     "domain": "doi.org",
+     "label": "X-ray Tomography of the Antikythera Mechanism — PoS. https://doi.org/10.22323/1.170.0022. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/discovery-and-scans/",
+   "text": "Inscriptions add a second constraint by naming divisions or functions on plates, and the wider epigraphic record from the wreck helps place such text in its archaeological context. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": [
+    {
+     "marker": 12,
+     "href": "https://doi.org/10.1163/1874-6772_seg_a62_202_210",
+     "domain": "doi.org",
+     "label": "SEG 62-202-210. Antikythera. Inscriptions on objects in the Antikythera shipwreck — Brill. https://doi.org/10.1163/1874-6772_seg_a62_202_210. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/discovery-and-scans/",
+   "text": "Where metal is missing, CT cannot recover a tooth count; where corrosion has merged layers, the scan may not resolve a shaft; and where text is lost, a reading remains an interpretation. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0022",
+     "domain": "doi.org",
+     "label": "X-ray Tomography of the Antikythera Mechanism — PoS. https://doi.org/10.22323/1.170.0022. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/discovery-and-scans/",
+   "text": "That is why competing reconstructions can agree on the broad picture — a geared astronomical calculator — while disagreeing on specific wheels and displays. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://doi.org/10.22323/1.170.0038",
+     "domain": "doi.org",
+     "label": "The Antikythera Mechanism and the Public Face of Hellenistic Science — PoS. https://doi.org/10.22323/1.170.0038. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/discovery-and-scans/",
+   "text": "Modern working replicas demonstrate that a proposed scheme can function; they do not prove that the lost original used that scheme. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0022",
+     "domain": "doi.org",
+     "label": "X-ray Tomography of the Antikythera Mechanism — PoS. https://doi.org/10.22323/1.170.0022. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "[The Antikythera mechanism]({{ 'how-the-antikythera-fragments-reveal-an/' | relative_url }}) was a hand-powered bronze calculator whose surviving fragments preserve more than 30 gears and traces of several dials. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "http://hdl.handle.net/1903/17429",
+     "domain": "hdl.handle.net",
+     "label": "The Antikythera Mechanism: Timepiece of the Ancient World — DRUM, University of Maryland. http://hdl.handle.net/1903/17429. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "Its gear train was designed to show relationships between calendars and astronomical cycles: the Metonic and Callippic calendar scales, the four-year Olympiad cycle, the Saros eclipse cycle and the Moon’s uneven motion. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0018",
+     "domain": "doi.org",
+     "label": "Building the Cosmos in the Antikythera Mechanism — Proceedings of Science. https://doi.org/10.22323/1.170.0018. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "That makes it more than an early timekeeping device: it was an analogue model of recurring celestial patterns, driven by a crank and read from pointers. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "http://hdl.handle.net/1903/17429",
+     "domain": "hdl.handle.net",
+     "label": "The Antikythera Mechanism: Timepiece of the Ancient World — DRUM, University of Maryland. http://hdl.handle.net/1903/17429. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0018",
+     "domain": "doi.org",
+     "label": "Building the Cosmos in the Antikythera Mechanism — Proceedings of Science. https://doi.org/10.22323/1.170.0018. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "The broad functions are well supported by surviving teeth, inscriptions and CT-based reconstructions; the exact wheel layout and some dial details remain disputed. Source details in endnotes. Source details in endnotes.",
+   "modality": "disputed",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://doi.org/10.1016/j.rineng.2025.108632",
+     "domain": "doi.org",
+     "label": "New reconstruction designs based on the Re-decrypt calendar dial on the front plate of Antikythera mechanism — Results in Engineering. https://doi.org/10.1016/j.rineng.2025.108632. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "A hand input turned the gearwork, and the wheels distributed that rotation to different displays. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "http://hdl.handle.net/1903/17429",
+     "domain": "hdl.handle.net",
+     "label": "The Antikythera Mechanism: Timepiece of the Ancient World — DRUM, University of Maryland. http://hdl.handle.net/1903/17429. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "Because the trains were linked, a proposed reconstruction cannot treat the dials as separate instruments: the same wheels must produce calendar, eclipse and lunar outputs that remain consistent with each other. Source details in endnotes.",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0018",
+     "domain": "doi.org",
+     "label": "Building the Cosmos in the Antikythera Mechanism — Proceedings of Science. https://doi.org/10.22323/1.170.0018. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "A wheel with a given number of teeth turns at a fixed ratio relative to its neighbour, so a reconstruction has to show how those ratios generate the cycles marked on the dials. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "CT-based studies have made more teeth and plate inscriptions readable than was possible from the corroded surface alone, but missing metal still leaves gaps in the count. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0018",
+     "domain": "doi.org",
+     "label": "Building the Cosmos in the Antikythera Mechanism — Proceedings of Science. https://doi.org/10.22323/1.170.0018. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://doi.org/10.1016/j.rineng.2025.108632",
+     "domain": "doi.org",
+     "label": "New reconstruction designs based on the Re-decrypt calendar dial on the front plate of Antikythera mechanism — Results in Engineering. https://doi.org/10.1016/j.rineng.2025.108632. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "The Metonic cycle is a 19-year period that reconciles lunar months with solar years: 235 lunar months are treated as equivalent to 19 years. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0018",
+     "domain": "doi.org",
+     "label": "Building the Cosmos in the Antikythera Mechanism — Proceedings of Science. https://doi.org/10.22323/1.170.0018. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "A calendar train that tracked this cycle would let the user compare a lunar calendar with the seasonal year, which is why the Metonic display is central to the mechanism’s purpose. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "http://hdl.handle.net/1903/17429",
+     "domain": "hdl.handle.net",
+     "label": "The Antikythera Mechanism: Timepiece of the Ancient World — DRUM, University of Maryland. http://hdl.handle.net/1903/17429. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0018",
+     "domain": "doi.org",
+     "label": "Building the Cosmos in the Antikythera Mechanism — Proceedings of Science. https://doi.org/10.22323/1.170.0018. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "The Callippic cycle is a 76-year refinement of the Metonic cycle, equivalent to four Metonic periods. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0018",
+     "domain": "doi.org",
+     "label": "Building the Cosmos in the Antikythera Mechanism — Proceedings of Science. https://doi.org/10.22323/1.170.0018. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "Its presence matters because it shows that the gearwork was not merely counting one short cycle: it also carried a longer correction scale. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "http://hdl.handle.net/1903/17429",
+     "domain": "hdl.handle.net",
+     "label": "The Antikythera Mechanism: Timepiece of the Ancient World — DRUM, University of Maryland. http://hdl.handle.net/1903/17429. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "The exact arrangement of the front-plate calendar dial is still being studied, and a 2025 engineering paper proposed new reconstruction designs for that part of the display. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://doi.org/10.1016/j.rineng.2025.108632",
+     "domain": "doi.org",
+     "label": "New reconstruction designs based on the Re-decrypt calendar dial on the front plate of Antikythera mechanism — Results in Engineering. https://doi.org/10.1016/j.rineng.2025.108632. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "The Olympiad display marked the four-year cycle of the Greek games. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0018",
+     "domain": "doi.org",
+     "label": "Building the Cosmos in the Antikythera Mechanism — Proceedings of Science. https://doi.org/10.22323/1.170.0018. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "Its inclusion shows that the mechanism was meant to connect celestial cycles with the Greek world’s own way of reckoning time, rather than to serve as a purely abstract astronomy tool. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "http://hdl.handle.net/1903/17429",
+     "domain": "hdl.handle.net",
+     "label": "The Antikythera Mechanism: Timepiece of the Ancient World — DRUM, University of Maryland. http://hdl.handle.net/1903/17429. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0018",
+     "domain": "doi.org",
+     "label": "Building the Cosmos in the Antikythera Mechanism — Proceedings of Science. https://doi.org/10.22323/1.170.0018. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "The display is widely accepted as part of the mechanism’s repertoire, but the precise wheel arrangement behind it depends on how the surviving fragments are read. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://doi.org/10.1016/j.rineng.2025.108632",
+     "domain": "doi.org",
+     "label": "New reconstruction designs based on the Re-decrypt calendar dial on the front plate of Antikythera mechanism — Results in Engineering. https://doi.org/10.1016/j.rineng.2025.108632. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "The Saros cycle is a period of 223 lunar months, roughly 18 years and 11 days, after which eclipse patterns tend to repeat. Source details in endnotes. Source details in endnotes.",
+   "modality": "inference",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0018",
+     "domain": "doi.org",
+     "label": "Building the Cosmos in the Antikythera Mechanism — Proceedings of Science. https://doi.org/10.22323/1.170.0018. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "Reconstructions of the mechanism place a Saros spiral dial with 223 cells on the rear display, using inscriptions and pointers to mark eclipse-related predictions across that cycle. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "http://hdl.handle.net/1903/17429",
+     "domain": "hdl.handle.net",
+     "label": "The Antikythera Mechanism: Timepiece of the Ancient World — DRUM, University of Maryland. http://hdl.handle.net/1903/17429. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0018",
+     "domain": "doi.org",
+     "label": "Building the Cosmos in the Antikythera Mechanism — Proceedings of Science. https://doi.org/10.22323/1.170.0018. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "The dial works from recurring cycle patterns and inscribed guidance, not from a calculation of every local viewing condition. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0018",
+     "domain": "doi.org",
+     "label": "Building the Cosmos in the Antikythera Mechanism — Proceedings of Science. https://doi.org/10.22323/1.170.0018. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "Its value is that it converts a long astronomical period into a readable sequence: the gear train advances the pointer, and the dial shows where the user is within the Saros cycle. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "http://hdl.handle.net/1903/17429",
+     "domain": "hdl.handle.net",
+     "label": "The Antikythera Mechanism: Timepiece of the Ancient World — DRUM, University of Maryland. http://hdl.handle.net/1903/17429. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0018",
+     "domain": "doi.org",
+     "label": "Building the Cosmos in the Antikythera Mechanism — Proceedings of Science. https://doi.org/10.22323/1.170.0018. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "Reconstructions explain the mechanism’s “lunar anomaly” display through a pin-and-slot device: one rotating part carries a pin that engages a slot in another part, so a steady input produces a non-uniform output. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0018",
+     "domain": "doi.org",
+     "label": "Building the Cosmos in the Antikythera Mechanism — Proceedings of Science. https://doi.org/10.22323/1.170.0018. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "In effect, the gear train reproduces a changing lunar speed rather than simply counting months. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "http://hdl.handle.net/1903/17429",
+     "domain": "hdl.handle.net",
+     "label": "The Antikythera Mechanism: Timepiece of the Ancient World — DRUM, University of Maryland. http://hdl.handle.net/1903/17429. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "This device is often linked to the lunar model associated with Hipparchos of Nicaea, and the phrase “Hipparchos gearing” is sometimes used. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "That label describes a functional relationship to Hipparchos’s lunar theory; it does not establish that Hipparchos designed or built the mechanism. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0018",
+     "domain": "doi.org",
+     "label": "Building the Cosmos in the Antikythera Mechanism — Proceedings of Science. https://doi.org/10.22323/1.170.0018. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "The pin-and-slot arrangement is strong evidence that the maker was modelling a specific astronomical behaviour, but the maker’s identity remains speculation. Source details in endnotes.",
+   "modality": "speculation",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0018",
+     "domain": "doi.org",
+     "label": "Building the Cosmos in the Antikythera Mechanism — Proceedings of Science. https://doi.org/10.22323/1.170.0018. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "The strongest evidence for the gear train is mechanical: surviving teeth, shafts and inscriptions constrain what ratios were possible, and any working reconstruction must reproduce the calendar, eclipse and lunar cycles together. Source details in endnotes. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "http://hdl.handle.net/1903/17429",
+     "domain": "hdl.handle.net",
+     "label": "The Antikythera Mechanism: Timepiece of the Ancient World — DRUM, University of Maryland. http://hdl.handle.net/1903/17429. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://doi.org/10.22323/1.170.0018",
+     "domain": "doi.org",
+     "label": "Building the Cosmos in the Antikythera Mechanism — Proceedings of Science. https://doi.org/10.22323/1.170.0018. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "That is why a replica can be useful: if it turns and displays the right cycles, it shows that a proposed arrangement is mechanically feasible. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "http://hdl.handle.net/1903/17429",
+     "domain": "hdl.handle.net",
+     "label": "The Antikythera Mechanism: Timepiece of the Ancient World — DRUM, University of Maryland. http://hdl.handle.net/1903/17429. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "It does not prove that the ancient maker used that arrangement. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://doi.org/10.1016/j.rineng.2025.108632",
+     "domain": "doi.org",
+     "label": "New reconstruction designs based on the Re-decrypt calendar dial on the front plate of Antikythera mechanism — Results in Engineering. https://doi.org/10.1016/j.rineng.2025.108632. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/gears-and-dials/",
+   "text": "Competing reconstructions differ over gear counts, the front display and the calendar dial, and a 2025 study again proposed a revised reading of the front-plate calendar mechanism. Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+     "domain": "en.wikipedia.org",
+     "label": "Antikythera mechanism — Wikipedia. https://en.wikipedia.org/wiki/Antikythera_mechanism. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://doi.org/10.1016/j.rineng.2025.108632",
+     "domain": "doi.org",
+     "label": "New reconstruction designs based on the Re-decrypt calendar dial on the front plate of Antikythera mechanism — Results in Engineering. https://doi.org/10.1016/j.rineng.2025.108632. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/reconstruction-debates/",
+   "text": "The eleven items located concern broadly unrelated subjects: speculative essays on the deep history of computing, a paper on the principle of virtual work, and several studies of land tenure and of \"competing claims\" in political and legal contexts Source details in endnotes. Source details in endnotes. Source details in endnotes. Source details in endnotes. Source details in endnotes. Source details in endnotes. Source details in endnotes. Source details in endnotes. Source details in endnotes. Source details in endnotes. Source details in endnotes..",
+   "modality": "speculation",
+   "markers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://doi.org/10.5281/zenodo.24387247",
+     "domain": "doi.org",
+     "label": "Why Didn't We Invent the Computer 300,000 Years Ago? — Zenodo. https://doi.org/10.5281/zenodo.24387247. Accessed December 20, 2026. Retrieved for this page; concerns a speculative essay on early computing and does not address the Antikythera mechanism"
+    },
+    {
+     "marker": 2,
+     "href": "https://doi.org/10.5281/zenodo.24231626",
+     "domain": "doi.org",
+     "label": "The Species That Learned to Learn: From Biological Survival to Artificial Intelligence — Zenodo. https://doi.org/10.5281/zenodo.24231626. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism"
+    },
+    {
+     "marker": 3,
+     "href": "https://hal.science/hal-05327885",
+     "domain": "hal.science",
+     "label": "Who Was the First to Formulate the Principle of Virtual Work? — HAL. https://hal.science/hal-05327885. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism"
+    },
+    {
+     "marker": 4,
+     "href": "https://doi.org/10.1017/9781108750479",
+     "domain": "doi.org",
+     "label": "Care and Support Rights After Neoliberalism — Cambridge University Press. https://doi.org/10.1017/9781108750479. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism"
+    },
+    {
+     "marker": 5,
+     "href": "https://doi.org/10.4324/9781315502571",
+     "domain": "doi.org",
+     "label": "Religion and Human Rights: Competing Claims? — Routledge. https://doi.org/10.4324/9781315502571. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism"
+    },
+    {
+     "marker": 6,
+     "href": "https://doi.org/10.1353/lar.2004.0015",
+     "domain": "doi.org",
+     "label": "Competing Claims on Disputed Lands: The Complexity of Resource Tenure in the Nicaraguan Interior — Latin American Research Review. https://doi.org/10.1353/lar.2004.0015. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism"
+    },
+    {
+     "marker": 7,
+     "href": "https://doi.org/10.1016/j.geoforum.2016.02.015",
+     "domain": "doi.org",
+     "label": "Contested hydrosocial territories and disputed water governance — Geoforum. https://doi.org/10.1016/j.geoforum.2016.02.015. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism"
+    },
+    {
+     "marker": 8,
+     "href": "https://doi.org/10.2307/jj.5371968.5",
+     "domain": "doi.org",
+     "label": "The Political Economy of Competing Claims — JSTOR. https://doi.org/10.2307/jj.5371968.5. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism"
+    },
+    {
+     "marker": 9,
+     "href": "https://doi.org/10.1332/23978821y2024d000000032",
+     "domain": "doi.org",
+     "label": "Care and Support Rights after Neoliberalism: Balancing Competing Claims through Policy and Law — International Journal of Care and Caring. https://doi.org/10.1332/23978821y2024d000000032. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism"
+    },
+    {
+     "marker": 10,
+     "href": "https://doi.org/10.4324/9781410604316-16",
+     "domain": "doi.org",
+     "label": "Competing Claims About Competing Knowledge Claims — Routledge. https://doi.org/10.4324/9781410604316-16. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism"
+    },
+    {
+     "marker": 11,
+     "href": "https://doi.org/10.1163/ej.9789004162648.i-308.29",
+     "domain": "doi.org",
+     "label": "African cities: Competing claims on urban land — Brill. https://doi.org/10.1163/ej.9789004162648.i-308.29. Accessed December 20, 2026. Retrieved for this page; unrelated to the Antikythera mechanism"
+    }
+   ]
+  }
+ ]
+}

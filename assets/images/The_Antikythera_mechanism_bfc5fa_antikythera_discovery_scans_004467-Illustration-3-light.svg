@@ -1,0 +1,344 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" data-theme="light" data-semantic-intent="taxonomy_list" data-relation-type="taxonomy" data-site-visual-identity="heritage-amber" role="img">
+  <title>Antikythera Mechanism Evidence Layers</title>
+  <style>:root {
+    --background: #f8fafc;
+    --panel: #ffffff;
+    --primary-text: #0f172a;
+    --muted-text: #64748b;
+    --inverse-text: #ffffff;
+    --border: #e2e8f0;
+    --shadow-color: #000000;
+    --icon-glow-color: #ffffff;
+    --icon-pad-bg: #1e293b;
+    --art-glow: #0891b2;
+    --art-glow-opacity: 0.10;
+    --art-sheen: #ffffff;
+    --art-sheen-opacity: 0.34;
+    --art-shadow: #0f172a;
+    --art-shadow-opacity: 0.14;
+    --art-muted-line: #94a3b8;
+    --art-panel-tint: #f1f5f9;
+    --semantic-risk: #b91c1c;
+    --semantic-warning: #c2410c;
+    --semantic-uncertain: #a16207;
+    --semantic-evidence: #1d4ed8;
+    --semantic-claim: #6d28d9;
+    --semantic-positive: #15803d;
+    --semantic-outcome: #0e7490;
+    --onion-separator: #000000;
+    --font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    --radius-xl: 16px;
+    --font-family-headline: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif;
+    --font-family-body: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif;
+    --font-heading: var(--font-family-headline);
+    --font-body: var(--font-family-body);
+    --font-size-h1: 64px;
+    --font-size-h2: 42px;
+    --font-size-h3: 29px;
+    --font-size-body: 21px;
+    --font-size-caption: 17px;
+    --secondary-text: var(--muted-text);
+    --panel-border: var(--border);
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --spacing-gutter-pct: 0.07;
+    --spacing-top-pct: 0.15;
+    --spacing-bottom-pct: 0.07;
+    --spacing-title-y-pct: 0.055;
+    --accent-1: #a16207;
+    --accent-text-1: #a16207;
+    --accent-2: #c2410c;
+    --accent-text-2: #c2410c;
+    --accent-3: #b45309;
+    --accent-text-3: #b45309;
+    --accent-4: #b91c1c;
+    --accent-text-4: #b91c1c;
+    --accent-5: #92400e;
+    --accent-text-5: #92400e;
+    --accent-6: #0369a1;
+    --accent-text-6: #0369a1;
+    --accent-7: #a16207;
+    --accent-text-7: #a16207;
+    --accent-8: #c2410c;
+    --accent-text-8: #c2410c;
+    --accent-9: #b45309;
+    --accent-text-9: #b45309;
+    --accent-10: #b91c1c;
+    --accent-text-10: #b91c1c;
+    --accent-11: #92400e;
+    --accent-text-11: #92400e;
+    --accent-12: #0369a1;
+    --accent-text-12: #0369a1;
+}
+:root[data-theme="dark"] {
+    --background: #0f172a;
+    --panel: #1e293b;
+    --primary-text: #f1f5f9;
+    --muted-text: #94a3b8;
+    --inverse-text: #0f172a;
+    --border: #334155;
+    --shadow-color: #000000;
+    --icon-glow-color: #ffffff;
+    --icon-pad-bg: #1e293b;
+    --art-glow: #7dd3fc;
+    --art-glow-opacity: 0.18;
+    --art-sheen: #ffffff;
+    --art-sheen-opacity: 0.18;
+    --art-shadow: #000000;
+    --art-shadow-opacity: 0.28;
+    --art-muted-line: #64748b;
+    --art-panel-tint: #1e293b;
+    --semantic-risk: #f87171;
+    --semantic-warning: #fb923c;
+    --semantic-uncertain: #fbbf24;
+    --semantic-evidence: #60a5fa;
+    --semantic-claim: #c084fc;
+    --semantic-positive: #4ade80;
+    --semantic-outcome: #22d3ee;
+    --onion-separator: #ffffff;
+    --accent-1: #fbbf24;
+    --accent-text-1: #fbbf24;
+    --accent-2: #fb923c;
+    --accent-text-2: #fb923c;
+    --accent-3: #f59e0b;
+    --accent-text-3: #f59e0b;
+    --accent-4: #fca5a5;
+    --accent-text-4: #fca5a5;
+    --accent-5: #d6a66f;
+    --accent-text-5: #d6a66f;
+    --accent-6: #7dd3fc;
+    --accent-text-6: #7dd3fc;
+    --accent-7: #fbbf24;
+    --accent-text-7: #fbbf24;
+    --accent-8: #fb923c;
+    --accent-text-8: #fb923c;
+    --accent-9: #f59e0b;
+    --accent-text-9: #f59e0b;
+    --accent-10: #fca5a5;
+    --accent-text-10: #fca5a5;
+    --accent-11: #d6a66f;
+    --accent-text-11: #d6a66f;
+    --accent-12: #7dd3fc;
+    --accent-text-12: #7dd3fc;
+}
+:root[data-theme="light"] {
+    --background: #f8fafc;
+    --panel: #ffffff;
+    --primary-text: #0f172a;
+    --muted-text: #64748b;
+    --inverse-text: #ffffff;
+    --border: #e2e8f0;
+    --shadow-color: #000000;
+    --icon-glow-color: #ffffff;
+    --icon-pad-bg: #1e293b;
+    --art-glow: #0891b2;
+    --art-glow-opacity: 0.10;
+    --art-sheen: #ffffff;
+    --art-sheen-opacity: 0.34;
+    --art-shadow: #0f172a;
+    --art-shadow-opacity: 0.14;
+    --art-muted-line: #94a3b8;
+    --art-panel-tint: #f1f5f9;
+    --semantic-risk: #b91c1c;
+    --semantic-warning: #c2410c;
+    --semantic-uncertain: #a16207;
+    --semantic-evidence: #1d4ed8;
+    --semantic-claim: #6d28d9;
+    --semantic-positive: #15803d;
+    --semantic-outcome: #0e7490;
+    --onion-separator: #000000;
+    --accent-1: #a16207;
+    --accent-text-1: #a16207;
+    --accent-2: #c2410c;
+    --accent-text-2: #c2410c;
+    --accent-3: #b45309;
+    --accent-text-3: #b45309;
+    --accent-4: #b91c1c;
+    --accent-text-4: #b91c1c;
+    --accent-5: #92400e;
+    --accent-text-5: #92400e;
+    --accent-6: #0369a1;
+    --accent-text-6: #0369a1;
+    --accent-7: #a16207;
+    --accent-text-7: #a16207;
+    --accent-8: #c2410c;
+    --accent-text-8: #c2410c;
+    --accent-9: #b45309;
+    --accent-text-9: #b45309;
+    --accent-10: #b91c1c;
+    --accent-text-10: #b91c1c;
+    --accent-11: #92400e;
+    --accent-text-11: #92400e;
+    --accent-12: #0369a1;
+    --accent-text-12: #0369a1;
+}</style>
+  <rect x="0" y="0" width="1920" height="1080" fill="#f8fafc" stroke="none" id="programmatic_background"/>
+  <line id="HEADER_DECOR" x1="960.0" x2="1080.0" y1="95.0" y2="95.0" stroke="var(--accent-1)" stroke-width="6" stroke-linecap="round"/>
+  <defs>
+    <pattern id="svg03cb2ff6-napkin-hatch" patternUnits="userSpaceOnUse" width="12" height="12">
+      <path d="M -3 12 L 12 -3 M 0 15 L 15 0" fill="none" stroke="var(--primary-text)" stroke-width="1" stroke-opacity="0.05"/>
+    </pattern>
+    <filter id="svg03cb2ff6-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="var(--shadow-color)" flood-opacity="0.15"/>
+    </filter>
+    <filter id="svg03cb2ff6-text-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="var(--shadow-color)" flood-opacity="0.8"/>
+    </filter>
+    <radialGradient id="svg03cb2ff6-universal-edge-vignette" cx="50%" cy="50%" r="72%">
+      <stop offset="0%" stop-color="var(--background)" stop-opacity="0"/>
+      <stop offset="72%" stop-color="var(--background)" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="var(--primary-text)" stop-opacity="0.08"/>
+    </radialGradient>
+    <linearGradient id="svg03cb2ff6-universal-surface-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--art-sheen)" stop-opacity="var(--art-sheen-opacity)"/>
+      <stop offset="46%" stop-color="var(--art-sheen)" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="var(--art-panel-tint)" stop-opacity="0.14"/>
+    </linearGradient>
+    <radialGradient id="svg03cb2ff6-universal-icon-aura" cx="50%" cy="42%" r="64%">
+      <stop offset="0%" stop-color="var(--art-glow)" stop-opacity="var(--art-glow-opacity)"/>
+      <stop offset="100%" stop-color="var(--background)" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="svg03cb2ff6-earth-core-horizon" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="var(--accent-2)" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="var(--background)" stop-opacity="0"/>
+    </linearGradient>
+    <marker id="svg03cb2ff6-arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 10 3.5, 0 7" fill="var(--muted-text)" opacity="0.6"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="var(--background)" id="CANVAS_BG"/>
+  <rect width="100%" height="100%" fill="url(#svg03cb2ff6-napkin-hatch)"/>
+  <rect id="UNIVERSAL_EDGE_VIGNETTE" width="100%" height="100%" fill="url(#svg03cb2ff6-universal-edge-vignette)" opacity="0.62"/>
+  <rect id="TITLE_FRAME" x="134" y="30" width="1652" height="70" fill="none"/>
+  <text id="TITLE" x="960.0" y="59" font-size="48" font-weight="700" fill="#0f172a" text-anchor="middle" style="font-size: 69px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 800; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-1.2px;" data-final-font-size="69">
+    <tspan x="960.0" dy="0.00px">Antikythera Mechanism Evidence Layers</tspan>
+  </text>
+  <g id="DIAGRAM_MAIN">
+    <rect id="EARTH_CORE_HORIZON" x="0" y="120" width="1920" height="380" fill="url(#svg03cb2ff6-earth-core-horizon)" opacity="0.80"/>
+    <path id="EARTH_CORE_SURFACE_GLINT" d="M 236 286 C 622 236 1298 236 1684 286" fill="none" stroke="var(--inverse-text)" stroke-width="2" stroke-opacity="0.12" stroke-linecap="round"/>
+    <!-- Layer 1 -->
+    <polygon fill="var(--accent-1)" fill-opacity="1.0" id="ITEM_1_BG_RING" stroke="var(--accent-1)" points="0,1080 0,677.42 34.62,656.09 72.78,633.84 111.49,612.54 150.7,592.2 190.4,572.82 230.57,554.42 271.17,537.02 312.19,520.61 353.6,505.22 395.37,490.85 437.49,477.51 479.92,465.2 522.64,453.94 565.62,443.74 608.84,434.59 652.27,426.5 695.89,419.48 739.66,413.54 783.57,408.67 827.58,404.88 871.68,402.17 915.83,400.54 960,400 1004.17,400.54 1048.32,402.17 1092.42,404.88 1136.43,408.67 1180.34,413.54 1224.11,419.48 1267.73,426.5 1311.16,434.59 1354.38,443.74 1397.36,453.94 1440.08,465.2 1482.51,477.51 1524.63,490.85 1566.4,505.22 1607.81,520.61 1648.83,537.02 1689.43,554.42 1729.6,572.82 1769.3,592.2 1808.51,612.54 1847.22,633.84 1885.38,656.09 1920,677.42 1920,1080" stroke-opacity="1.0"/>
+    <polyline stroke="var(--accent-1)" stroke-width="2" stroke-dasharray="10 10" fill="none" points="34.62,656.09 72.78,633.84 111.49,612.54 150.7,592.2 190.4,572.82 230.57,554.42 271.17,537.02 312.19,520.61 353.6,505.22 395.37,490.85 437.49,477.51 479.92,465.2 522.64,453.94 565.62,443.74 608.84,434.59 652.27,426.5 695.89,419.48 739.66,413.54 783.57,408.67 827.58,404.88 871.68,402.17 915.83,400.54 960,400 1004.17,400.54 1048.32,402.17 1092.42,404.88 1136.43,408.67 1180.34,413.54 1224.11,419.48 1267.73,426.5 1311.16,434.59 1354.38,443.74 1397.36,453.94 1440.08,465.2 1482.51,477.51 1524.63,490.85 1566.4,505.22 1607.81,520.61 1648.83,537.02 1689.43,554.42 1729.6,572.82 1769.3,592.2 1808.51,612.54 1847.22,633.84 1885.38,656.09"/>
+    <!-- Layer 2 -->
+    <polygon fill="var(--accent-2)" fill-opacity="1.0" id="ITEM_2_BG_RING" stroke="var(--accent-2)" points="0,1080 0,858.15 9.92,850.99 43.31,828.08 77.25,805.99 111.73,784.75 146.72,764.36 182.2,744.83 218.14,726.18 254.53,708.42 291.35,691.55 328.57,675.6 366.17,660.56 404.13,646.45 442.43,633.28 481.03,621.05 519.92,609.77 559.08,599.45 598.48,590.09 638.1,581.7 677.91,574.29 717.89,567.86 758.02,562.41 798.27,557.95 838.62,554.47 879.04,551.99 919.51,550.5 960,550 1000.49,550.5 1040.96,551.99 1081.38,554.47 1121.73,557.95 1161.98,562.41 1202.11,567.86 1242.09,574.29 1281.9,581.7 1321.52,590.09 1360.92,599.45 1400.08,609.77 1438.97,621.05 1477.57,633.28 1515.87,646.45 1553.83,660.56 1591.43,675.6 1628.65,691.55 1665.47,708.42 1701.86,726.18 1737.8,744.83 1773.28,764.36 1808.27,784.75 1842.75,805.99 1876.69,828.08 1910.08,850.99 1920,858.15 1920,1080" stroke-opacity="1.0"/>
+    <polyline stroke="var(--accent-2)" stroke-width="2" stroke-dasharray="10 10" fill="none" points="9.92,850.99 43.31,828.08 77.25,805.99 111.73,784.75 146.72,764.36 182.2,744.83 218.14,726.18 254.53,708.42 291.35,691.55 328.57,675.6 366.17,660.56 404.13,646.45 442.43,633.28 481.03,621.05 519.92,609.77 559.08,599.45 598.48,590.09 638.1,581.7 677.91,574.29 717.89,567.86 758.02,562.41 798.27,557.95 838.62,554.47 879.04,551.99 919.51,550.5 960,550 1000.49,550.5 1040.96,551.99 1081.38,554.47 1121.73,557.95 1161.98,562.41 1202.11,567.86 1242.09,574.29 1281.9,581.7 1321.52,590.09 1360.92,599.45 1400.08,609.77 1438.97,621.05 1477.57,633.28 1515.87,646.45 1553.83,660.56 1591.43,675.6 1628.65,691.55 1665.47,708.42 1701.86,726.18 1737.8,744.83 1773.28,764.36 1808.27,784.75 1842.75,805.99 1876.69,828.08 1910.08,850.99"/>
+    <!-- Layer 3 -->
+    <polygon fill="var(--accent-3)" fill-opacity="1.0" id="ITEM_3_BG_RING" stroke="var(--accent-3)" points="0,1080 0,1047.56 8.41,1040.48 37.15,1017.48 66.45,995.19 96.29,973.62 126.64,952.8 157.5,932.72 188.85,913.41 220.65,894.87 252.9,877.12 285.58,860.16 318.67,844.02 352.14,828.69 385.97,814.18 420.16,800.51 454.67,787.68 489.48,775.71 524.57,764.59 559.93,754.34 595.53,744.95 631.35,736.45 667.36,728.82 703.56,722.08 739.9,716.24 776.38,711.28 812.97,707.22 849.65,704.06 886.4,701.81 923.19,700.45 960,700 996.81,700.45 1033.6,701.81 1070.35,704.06 1107.03,707.22 1143.62,711.28 1180.1,716.24 1216.44,722.08 1252.64,728.82 1288.65,736.45 1324.47,744.95 1360.07,754.34 1395.43,764.59 1430.52,775.71 1465.33,787.68 1499.84,800.51 1534.03,814.18 1567.86,828.69 1601.33,844.02 1634.42,860.16 1667.1,877.12 1699.35,894.87 1731.15,913.41 1762.5,932.72 1793.36,952.8 1823.71,973.62 1853.55,995.19 1882.85,1017.48 1911.59,1040.48 1920,1047.56 1920,1080" stroke-opacity="1.0"/>
+    <polyline stroke="var(--accent-3)" stroke-width="2" stroke-dasharray="10 10" fill="none" points="8.41,1040.48 37.15,1017.48 66.45,995.19 96.29,973.62 126.64,952.8 157.5,932.72 188.85,913.41 220.65,894.87 252.9,877.12 285.58,860.16 318.67,844.02 352.14,828.69 385.97,814.18 420.16,800.51 454.67,787.68 489.48,775.71 524.57,764.59 559.93,754.34 595.53,744.95 631.35,736.45 667.36,728.82 703.56,722.08 739.9,716.24 776.38,711.28 812.97,707.22 849.65,704.06 886.4,701.81 923.19,700.45 960,700 996.81,700.45 1033.6,701.81 1070.35,704.06 1107.03,707.22 1143.62,711.28 1180.1,716.24 1216.44,722.08 1252.64,728.82 1288.65,736.45 1324.47,744.95 1360.07,754.34 1395.43,764.59 1430.52,775.71 1465.33,787.68 1499.84,800.51 1534.03,814.18 1567.86,828.69 1601.33,844.02 1634.42,860.16 1667.1,877.12 1699.35,894.87 1731.15,913.41 1762.5,932.72 1793.36,952.8 1823.71,973.62 1853.55,995.19 1882.85,1017.48 1911.59,1040.48"/>
+    <!-- Layer 4 -->
+    <polygon fill="var(--accent-1)" fill-opacity="1.0" id="ITEM_4_BG_RING" stroke="var(--accent-1)" points="206.36,1080 209.98,1077.52 237.75,1059.45 265.96,1042.07 294.59,1025.38 323.61,1009.41 353.02,994.15 382.8,979.61 412.92,965.82 443.38,952.76 474.14,940.46 505.2,928.92 536.53,918.14 568.12,908.13 599.94,898.9 631.98,890.46 664.21,882.8 696.63,875.94 729.2,869.88 761.91,864.61 794.75,860.15 827.68,856.5 860.69,853.66 893.76,851.63 926.87,850.41 960,850 993.13,850.41 1026.24,851.63 1059.31,853.66 1092.32,856.5 1125.25,860.15 1158.09,864.61 1190.8,869.88 1223.37,875.94 1255.79,882.8 1288.02,890.46 1320.06,898.9 1351.88,908.13 1383.47,918.14 1414.8,928.92 1445.86,940.46 1476.62,952.76 1507.08,965.82 1537.2,979.61 1566.98,994.15 1596.39,1009.41 1625.41,1025.38 1654.04,1042.07 1682.25,1059.45 1710.02,1077.52 1713.64,1080" stroke-opacity="1.0"/>
+    <polyline stroke="var(--accent-4)" stroke-width="2" stroke-dasharray="10 10" fill="none" points="209.98,1077.52 237.75,1059.45 265.96,1042.07 294.59,1025.38 323.61,1009.41 353.02,994.15 382.8,979.61 412.92,965.82 443.38,952.76 474.14,940.46 505.2,928.92 536.53,918.14 568.12,908.13 599.94,898.9 631.98,890.46 664.21,882.8 696.63,875.94 729.2,869.88 761.91,864.61 794.75,860.15 827.68,856.5 860.69,853.66 893.76,851.63 926.87,850.41 960,850 993.13,850.41 1026.24,851.63 1059.31,853.66 1092.32,856.5 1125.25,860.15 1158.09,864.61 1190.8,869.88 1223.37,875.94 1255.79,882.8 1288.02,890.46 1320.06,898.9 1351.88,908.13 1383.47,918.14 1414.8,928.92 1445.86,940.46 1476.62,952.76 1507.08,965.82 1537.2,979.61 1566.98,994.15 1596.39,1009.41 1625.41,1025.38 1654.04,1042.07 1682.25,1059.45 1710.02,1077.52"/>
+    <!-- Central Axis Line -->
+    <line x1="960" y1="200" x2="960" y2="1050" stroke="var(--primary-text)" stroke-width="4" stroke-dasharray="16 12" stroke-linecap="round" opacity="0.3"/>
+    <circle cx="960" cy="250.0" r="64" fill="url(#svg03cb2ff6-universal-icon-aura)" opacity="0.82"/>
+    <g transform="translate(960, 250.0)">
+      <circle id="ITEM_1_STROKE" cx="0" cy="0" r="37" fill="transparent" stroke="var(--accent-1)" stroke-width="3" stroke-opacity="1.0"/>
+      <circle id="ITEM_1_BORDER" cx="0" cy="0" r="45" fill="transparent" stroke="var(--accent-1)" stroke-width="3" stroke-dasharray="6 4" stroke-opacity="1.0"/>
+      <circle id="ITEM_1_PAD" cx="0.00" cy="0.00" r="40.00" fill="var(--icon-pad-bg)" stroke="var(--accent-1)" stroke-width="2" opacity="1" stroke-opacity="0.72" data-badge-layer="pad"/>
+      <circle id="ITEM_1_PAD_INNER" cx="0.00" cy="0.00" r="31.20" fill="var(--accent-1)" fill-opacity="0.12" stroke="none" data-badge-layer="tint"/>
+      <g id="ITEM_1_ICON" transform="translate(-25, -25)" data-icon-size="50" fill="none" stroke="var(--accent-1)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
+        <circle cx="25.0" cy="25.0" r="20.0" fill="none" stroke="var(--accent-1)" stroke-width="2" opacity="0.5"/>
+      </g>
+    </g>
+    <!-- Connector -->
+    <line id="ITEM_1_CONN" x1="920" y1="250.0" x2="670.0" y2="250.0" stroke="var(--accent-1)" stroke-width="2" stroke-dasharray="4 4" opacity="0.6" stroke-opacity="1.0"/>
+    <circle cx="670.0" cy="250.0" r="5" fill="var(--accent-1)"/>
+    <!-- Rigid text block -->
+    <!-- _FRAME guarantees text wraps neatly within text_w -->
+    <rect id="ITEM_1_TEXT_BG" x="32.0" y="159.0" width="636.0" height="207.0" rx="22" fill="var(--panel)" fill-opacity="0.94" stroke="var(--primary-text)" stroke-opacity="0.12" stroke-width="1.5"/>
+    <rect x="32.0" y="159.0" width="636.0" height="207.0" rx="16" fill="url(#svg03cb2ff6-universal-surface-sheen)" opacity="0.76"/>
+    <rect id="ITEM_1_HEAD_FRAME" x="50.0" y="175.0" width="600" height="45" fill="none"/>
+    <text id="ITEM_1_HEAD" data-bg-id="ITEM_1_TEXT_BG" x="650.0" y="175.0" font-weight="bold" font-size="28" fill="var(--accent-text-1)" text-anchor="end" fill-opacity="1.0" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
+      <tspan x="650.0" dy="0.00px">External Context</tspan>
+    </text>
+    <rect id="ITEM_1_BODY_FRAME" x="50.0" y="265.0" width="600" height="85" fill="none"/>
+    <text id="ITEM_1_BODY" data-bg-id="ITEM_1_TEXT_BG" x="650.0" y="265.0" font-size="20" fill="var(--primary-text)" text-anchor="end" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+      <tspan x="650.0" dy="0.00px">Shipwreck cargo and early diving history records</tspan>
+    </text>
+    <circle cx="960" cy="483.33333333333337" r="64" fill="url(#svg03cb2ff6-universal-icon-aura)" opacity="0.82"/>
+    <g transform="translate(960, 483.33333333333337)">
+      <circle id="ITEM_2_STROKE" cx="0" cy="0" r="37" fill="transparent" stroke="var(--accent-2)" stroke-width="3" stroke-opacity="1.0"/>
+      <circle id="ITEM_2_BORDER" cx="0" cy="0" r="45" fill="transparent" stroke="var(--accent-2)" stroke-width="3" stroke-dasharray="6 4" stroke-opacity="1.0"/>
+      <circle id="ITEM_2_PAD" cx="0.00" cy="0.00" r="40.00" fill="var(--icon-pad-bg)" stroke="var(--accent-2)" stroke-width="2" opacity="1" stroke-opacity="0.72" data-badge-layer="pad"/>
+      <circle id="ITEM_2_PAD_INNER" cx="0.00" cy="0.00" r="31.20" fill="var(--accent-2)" fill-opacity="0.12" stroke="none" data-badge-layer="tint"/>
+      <g id="ITEM_2_ICON" transform="translate(-25, -25)" data-icon-size="50" fill="none" stroke="var(--accent-2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
+        <circle cx="25.0" cy="25.0" r="20.0" fill="none" stroke="var(--accent-2)" stroke-width="2" opacity="0.5"/>
+      </g>
+    </g>
+    <!-- Connector -->
+    <line id="ITEM_2_CONN" x1="1000" y1="483.33333333333337" x2="1250.0" y2="483.33333333333337" stroke="var(--accent-2)" stroke-width="2" stroke-dasharray="4 4" opacity="0.6" stroke-opacity="1.0"/>
+    <circle cx="1250.0" cy="483.33333333333337" r="5" fill="var(--accent-2)"/>
+    <!-- Rigid text block -->
+    <!-- _FRAME guarantees text wraps neatly within text_w -->
+    <rect id="ITEM_2_TEXT_BG" x="1252.0" y="392.3" width="636.0" height="207.0" rx="22" fill="var(--panel)" fill-opacity="0.94" stroke="var(--primary-text)" stroke-opacity="0.12" stroke-width="1.5"/>
+    <rect x="1252.0" y="392.3" width="636.0" height="207.0" rx="16" fill="url(#svg03cb2ff6-universal-surface-sheen)" opacity="0.76"/>
+    <rect id="ITEM_2_HEAD_FRAME" x="1270.0" y="408.33333333333337" width="600" height="45" fill="none"/>
+    <text id="ITEM_2_HEAD" data-bg-id="ITEM_2_TEXT_BG" x="1270.0" y="408.33333333333337" font-weight="bold" font-size="28" fill="var(--accent-text-2)" text-anchor="start" fill-opacity="1.0" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
+      <tspan x="1270.0" dy="0.00px">Surface Artifacts</tspan>
+    </text>
+    <rect id="ITEM_2_BODY_FRAME" x="1270.0" y="498.33333333333337" width="600" height="85" fill="none"/>
+    <text id="ITEM_2_BODY" data-bg-id="ITEM_2_TEXT_BG" x="1270.0" y="498.33333333333337" font-size="20" fill="var(--primary-text)" text-anchor="start" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+      <tspan x="1270.0" dy="0.00px">Corroded bronze plates and visible inscriptions</tspan>
+    </text>
+    <circle cx="960" cy="716.6666666666667" r="64" fill="url(#svg03cb2ff6-universal-icon-aura)" opacity="0.82"/>
+    <g transform="translate(960, 716.6666666666667)">
+      <circle id="ITEM_3_STROKE" cx="0" cy="0" r="37" fill="transparent" stroke="var(--accent-3)" stroke-width="3" stroke-opacity="1.0"/>
+      <circle id="ITEM_3_BORDER" cx="0" cy="0" r="45" fill="transparent" stroke="var(--accent-3)" stroke-width="3" stroke-dasharray="6 4" stroke-opacity="1.0"/>
+      <circle id="ITEM_3_PAD" cx="0.00" cy="0.00" r="40.00" fill="var(--icon-pad-bg)" stroke="var(--accent-3)" stroke-width="2" opacity="1" stroke-opacity="0.72" data-badge-layer="pad"/>
+      <circle id="ITEM_3_PAD_INNER" cx="0.00" cy="0.00" r="31.20" fill="var(--accent-3)" fill-opacity="0.12" stroke="none" data-badge-layer="tint"/>
+      <g id="ITEM_3_ICON" transform="translate(-25, -25)" data-icon-size="50" fill="none" stroke="var(--accent-3)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
+        <circle cx="25.0" cy="25.0" r="20.0" fill="none" stroke="var(--accent-3)" stroke-width="2" opacity="0.5"/>
+      </g>
+    </g>
+    <!-- Connector -->
+    <line id="ITEM_3_CONN" x1="920" y1="716.6666666666667" x2="670.0" y2="716.6666666666667" stroke="var(--accent-3)" stroke-width="2" stroke-dasharray="4 4" opacity="0.6" stroke-opacity="1.0"/>
+    <circle cx="670.0" cy="716.6666666666667" r="5" fill="var(--accent-3)"/>
+    <!-- Rigid text block -->
+    <!-- _FRAME guarantees text wraps neatly within text_w -->
+    <rect id="ITEM_3_TEXT_BG" x="32.0" y="625.7" width="636.0" height="207.0" rx="22" fill="var(--panel)" fill-opacity="0.94" stroke="var(--primary-text)" stroke-opacity="0.12" stroke-width="1.5"/>
+    <rect x="32.0" y="625.7" width="636.0" height="207.0" rx="16" fill="url(#svg03cb2ff6-universal-surface-sheen)" opacity="0.76"/>
+    <rect id="ITEM_3_HEAD_FRAME" x="50.0" y="641.6666666666667" width="600" height="45" fill="none"/>
+    <text id="ITEM_3_HEAD" data-bg-id="ITEM_3_TEXT_BG" x="650.0" y="641.6666666666667" font-weight="bold" font-size="28" fill="var(--accent-text-3)" text-anchor="end" fill-opacity="1.0" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
+      <tspan x="650.0" dy="0.00px">Internal Mechanics</tspan>
+    </text>
+    <rect id="ITEM_3_BODY_FRAME" x="50.0" y="731.6666666666667" width="600" height="85" fill="none"/>
+    <text id="ITEM_3_BODY" data-bg-id="ITEM_3_TEXT_BG" x="650.0" y="731.6666666666667" font-size="20" fill="var(--primary-text)" text-anchor="end" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+      <tspan x="650.0" dy="0.00px">Hidden shafts and gear teeth revealed by scans</tspan>
+    </text>
+    <circle cx="960" cy="900.0" r="64" fill="url(#svg03cb2ff6-universal-icon-aura)" opacity="0.82"/>
+    <g transform="translate(960, 900.0)">
+      <circle id="ITEM_4_STROKE" cx="0" cy="0" r="37" fill="transparent" stroke="var(--accent-1)" stroke-width="3" stroke-opacity="1.0"/>
+      <circle id="ITEM_4_BORDER" cx="0" cy="0" r="45" fill="transparent" stroke="var(--accent-1)" stroke-width="3" stroke-dasharray="6 4" stroke-opacity="1.0"/>
+      <circle id="ITEM_4_PAD" cx="0.00" cy="0.00" r="40.00" fill="var(--icon-pad-bg)" stroke="var(--accent-1)" stroke-width="2" opacity="1" stroke-opacity="0.72" data-badge-layer="pad"/>
+      <circle id="ITEM_4_PAD_INNER" cx="0.00" cy="0.00" r="31.20" fill="var(--accent-1)" fill-opacity="0.12" stroke="none" data-badge-layer="tint"/>
+      <g id="ITEM_4_ICON" transform="translate(-25, -25)" data-icon-size="50" fill="none" stroke="var(--accent-4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
+        <circle cx="25.0" cy="25.0" r="20.0" fill="none" stroke="var(--accent-1)" stroke-width="2" opacity="0.5"/>
+      </g>
+    </g>
+    <!-- Connector -->
+    <line id="ITEM_4_CONN" x1="1000" y1="900.0" x2="1250.0" y2="900.0" stroke="var(--accent-1)" stroke-width="2" stroke-dasharray="4 4" opacity="0.6" stroke-opacity="1.0"/>
+    <circle cx="1250.0" cy="900.0" r="5" fill="var(--accent-4)"/>
+    <!-- Rigid text block -->
+    <!-- _FRAME guarantees text wraps neatly within text_w -->
+    <rect id="ITEM_4_TEXT_BG" x="1252.0" y="809.0" width="636.0" height="207.0" rx="22" fill="var(--panel)" fill-opacity="0.94" stroke="var(--primary-text)" stroke-opacity="0.12" stroke-width="1.5"/>
+    <rect x="1252.0" y="809.0" width="636.0" height="207.0" rx="16" fill="url(#svg03cb2ff6-universal-surface-sheen)" opacity="0.76"/>
+    <rect id="ITEM_4_HEAD_FRAME" x="1270.0" y="825.0" width="600" height="45" fill="none"/>
+    <text id="ITEM_4_HEAD" data-bg-id="ITEM_4_TEXT_BG" x="1270.0" y="825.0" font-weight="bold" font-size="28" fill="var(--accent-text-1)" text-anchor="start" fill-opacity="1.0" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
+      <tspan x="1270.0" dy="0.00px">Functional Models</tspan>
+    </text>
+    <rect id="ITEM_4_BODY_FRAME" x="1270.0" y="915.0" width="600" height="85" fill="none"/>
+    <text id="ITEM_4_BODY" data-bg-id="ITEM_4_TEXT_BG" x="1270.0" y="915.0" font-size="20" fill="var(--primary-text)" text-anchor="start" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+      <tspan x="1270.0" dy="0.00px">Working replicas proving proposed</tspan>
+      <tspan x="1270.0" dy="26.45px">astronomical schemes</tspan>
+    </text>
+  </g>
+  <text id="SOURCE_NOTE" x="134.0" y="1058.0" fill="var(--muted-text)" opacity="1" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+    <tspan x="134.0" dy="0.00px">Source: The Antikythera mechanism antikythera discovery scans</tspan>
+  </text>
+  <text id="EDITORIAL_NOTE" x="1786.0" y="1058.0" fill="var(--semantic-uncertain)" opacity="1" text-anchor="end" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+    <tspan x="1786.0" dy="0.00px">Interpretations remain disputed; wording reflects source uncertainty.</tspan>
+  </text>
+</svg>

@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "links_scanned": 35,
+  "unreadable_destination_total": 12,
+  "links": [
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa.md",
+      "anchor": "https://en.wikipedia.org/wiki/Antikythera\\_mechanism",
+      "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa.md",
+      "anchor": "https://en.wikipedia.org/wiki/Antikythera",
+      "target": "https://en.wikipedia.org/wiki/Antikythera",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa.md",
+      "anchor": "https://en.wikipedia.org/wiki/Antikythera\\_wreck",
+      "target": "https://en.wikipedia.org/wiki/Antikythera_wreck",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa.md",
+      "anchor": "https://en.wikipedia.org/wiki/Michael\\_T.\\_Wright\\_%28curator%29",
+      "target": "https://en.wikipedia.org/wiki/Michael_T._Wright_%28curator%29",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa.md",
+      "anchor": "https://openalex.org/W2000679769",
+      "target": "https://openalex.org/W2000679769",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa.md",
+      "anchor": "https://openalex.org/W2172176758",
+      "target": "https://openalex.org/W2172176758",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa.md",
+      "anchor": "https://openalex.org/W2009291523",
+      "target": "https://openalex.org/W2009291523",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa.md",
+      "anchor": "https://doi.org/10.1038/s41598-021-84310-w",
+      "target": "https://doi.org/10.1038/s41598-021-84310-w",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_discovery_scans_004467.md",
+      "anchor": "https://en.wikipedia.org/wiki/Archaeological\\_diving",
+      "target": "https://en.wikipedia.org/wiki/Archaeological_diving",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_discovery_scans_004467.md",
+      "anchor": "https://en.wikipedia.org/wiki/History\\_of\\_underwater\\_diving",
+      "target": "https://en.wikipedia.org/wiki/History_of_underwater_diving",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_discovery_scans_004467.md",
+      "anchor": "https://doi.org/10.22323/1.170.0022",
+      "target": "https://doi.org/10.22323/1.170.0022",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_discovery_scans_004467.md",
+      "anchor": "https://doi.org/10.22323/1.170.0038",
+      "target": "https://doi.org/10.22323/1.170.0038",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_discovery_scans_004467.md",
+      "anchor": "http://hdl.handle.net/1974/6713",
+      "target": "http://hdl.handle.net/1974/6713",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_discovery_scans_004467.md",
+      "anchor": "https://doi.org/10.5281/zenodo.23293145",
+      "target": "https://doi.org/10.5281/zenodo.23293145",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_discovery_scans_004467.md",
+      "anchor": "https://openalex.org/W4404479918",
+      "target": "https://openalex.org/W4404479918",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_discovery_scans_004467.md",
+      "anchor": "https://doi.org/10.1016/j.ocecoaman.2026.108278",
+      "target": "https://doi.org/10.1016/j.ocecoaman.2026.108278",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_discovery_scans_004467.md",
+      "anchor": "https://scholarcommons.sc.edu/leg/47",
+      "target": "https://scholarcommons.sc.edu/leg/47",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_discovery_scans_004467.md",
+      "anchor": "https://hdl.handle.net/1969.1/ETD-TAMU-2010-05-7795",
+      "target": "https://hdl.handle.net/1969.1/ETD-TAMU-2010-05-7795",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_discovery_scans_004467.md",
+      "anchor": "https://doi.org/10.1093/gao/9781884446054.article.t2080436",
+      "target": "https://doi.org/10.1093/gao/9781884446054.article.t2080436",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_discovery_scans_004467.md",
+      "anchor": "https://doi.org/10.1163/1874-6772\\_seg\\_a62\\_202\\_210",
+      "target": "https://doi.org/10.1163/1874-6772_seg_a62_202_210",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_gears_dials_02d9b8.md",
+      "anchor": "https://en.wikipedia.org/wiki/Antikythera\\_mechanism",
+      "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_gears_dials_02d9b8.md",
+      "anchor": "http://hdl.handle.net/1903/17429",
+      "target": "http://hdl.handle.net/1903/17429",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_gears_dials_02d9b8.md",
+      "anchor": "https://doi.org/10.22323/1.170.0018",
+      "target": "https://doi.org/10.22323/1.170.0018",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_gears_dials_02d9b8.md",
+      "anchor": "https://doi.org/10.1016/j.rineng.2025.108632",
+      "target": "https://doi.org/10.1016/j.rineng.2025.108632",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_reconstructions_makers_e74c81.md",
+      "anchor": "https://doi.org/10.5281/zenodo.24387247",
+      "target": "https://doi.org/10.5281/zenodo.24387247",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_reconstructions_makers_e74c81.md",
+      "anchor": "https://doi.org/10.5281/zenodo.24231626",
+      "target": "https://doi.org/10.5281/zenodo.24231626",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_reconstructions_makers_e74c81.md",
+      "anchor": "https://hal.science/hal-05327885",
+      "target": "https://hal.science/hal-05327885",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_reconstructions_makers_e74c81.md",
+      "anchor": "https://doi.org/10.1017/9781108750479",
+      "target": "https://doi.org/10.1017/9781108750479",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_reconstructions_makers_e74c81.md",
+      "anchor": "https://doi.org/10.4324/9781315502571",
+      "target": "https://doi.org/10.4324/9781315502571",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_reconstructions_makers_e74c81.md",
+      "anchor": "https://doi.org/10.1353/lar.2004.0015",
+      "target": "https://doi.org/10.1353/lar.2004.0015",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_reconstructions_makers_e74c81.md",
+      "anchor": "https://doi.org/10.1016/j.geoforum.2016.02.015",
+      "target": "https://doi.org/10.1016/j.geoforum.2016.02.015",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_reconstructions_makers_e74c81.md",
+      "anchor": "https://doi.org/10.2307/jj.5371968.5",
+      "target": "https://doi.org/10.2307/jj.5371968.5",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_reconstructions_makers_e74c81.md",
+      "anchor": "https://doi.org/10.1332/23978821y2024d000000032",
+      "target": "https://doi.org/10.1332/23978821y2024d000000032",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_reconstructions_makers_e74c81.md",
+      "anchor": "https://doi.org/10.4324/9781410604316-16",
+      "target": "https://doi.org/10.4324/9781410604316-16",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "The_Antikythera_mechanism_bfc5fa_antikythera_reconstructions_makers_e74c81.md",
+      "anchor": "https://doi.org/10.1163/ej.9789004162648.i-308.29",
+      "target": "https://doi.org/10.1163/ej.9789004162648.i-308.29",
+      "generic": false,
+      "probable_mismatch": false
+    }
+  ],
+  "generic_anchor_total": 0,
+  "probable_mismatch_total": 0,
+  "overoptimized_anchors": {},
+  "overoptimized_anchor_total": 0,
+  "rule": {
+    "generic_vocabulary": [
+      "click here",
+      "details",
+      "here",
+      "learn more",
+      "more info",
+      "read more",
+      "see more",
+      "this article",
+      "this page"
+    ],
+    "max_distinct_destinations_per_anchor": 1
+  },
+  "grants_authority": false,
+  "site_id": "l5-20261220-s4-antikythera",
+  "pages_read": 5,
+  "status": "measured"
+}

@@ -1,0 +1,31 @@
+{
+ "schema_version": 1,
+ "constraint": "TITLE_SERP_BOUND_V1",
+ "bound": 60,
+ "audited": 5,
+ "violations": 0,
+ "findings": [],
+ "grants_authority": false,
+ "enforced_findings": [
+  {
+   "schema_version": 1,
+   "constraint": "TITLE_SERP_BOUND_V1",
+   "page_id": "The_Antikythera_mechanism_bfc5fa",
+   "title": "How the Antikythera Fragments Reveal an Ancient Astronomical Computer",
+   "char_count": 69,
+   "bound": 60,
+   "derived_serp_title": "How the Antikythera Fragments Reveal an Ancient Astronomical",
+   "seo_title_set": true
+  },
+  {
+   "schema_version": 1,
+   "constraint": "TITLE_SERP_BOUND_V1",
+   "page_id": "The_Antikythera_mechanism_bfc5fa_antikythera_reconstructions_makers_e74c81",
+   "title": "How Much of the Antikythera Mechanism Is Still Reconstructed?",
+   "char_count": 61,
+   "bound": 60,
+   "derived_serp_title": "How Much of the Antikythera Mechanism Is Still",
+   "seo_title_set": true
+  }
+ ]
+}

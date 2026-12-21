@@ -1,0 +1,645 @@
+{
+ "nodes": [
+  {
+   "id": "/how-the-antikythera-fragments-reveal-an/",
+   "label": "How the Antikythera Fragments Reveal an Ancient Astronomical Computer",
+   "kind": "page",
+   "words": 1419
+  },
+  {
+   "id": "/discovery-and-scans/",
+   "label": "How X Rays and CT Unlocked the Antikythera Fragments",
+   "kind": "page",
+   "words": 1117
+  },
+  {
+   "id": "/gears-and-dials/",
+   "label": "What the Antikythera Gears Calculated About the Sky",
+   "kind": "page",
+   "words": 1197
+  },
+  {
+   "id": "/reconstruction-debates/",
+   "label": "How Much of the Antikythera Mechanism Is Still Reconstructed?",
+   "kind": "page",
+   "words": 1566
+  }
+ ],
+ "edges": [
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_wreck",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://openalex.org/W2000679769",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://openalex.org/W2172176758",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://openalex.org/W2172176758",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://doi.org/10.1038/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://openalex.org/W2172176758",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://doi.org/10.1038/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://openalex.org/W2009291523",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://openalex.org/W2009291523",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://openalex.org/W2172176758",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://openalex.org/W2172176758",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://openalex.org/W2172176758",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://doi.org/10.1038/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://openalex.org/W2172176758",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://en.wikipedia.org/wiki/Michael_T._Wright_%28curator%29",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://openalex.org/W2000679769",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://openalex.org/W2000679769",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://doi.org/10.1038/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://doi.org/10.1038/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://en.wikipedia.org/wiki/Michael_T._Wright_%28curator%29",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://openalex.org/W2172176758",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://en.wikipedia.org/wiki/Michael_T._Wright_%28curator%29",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://openalex.org/W2172176758",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://doi.org/10.1038/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-the-antikythera-fragments-reveal-an/",
+   "target": "https://doi.org/10.1038/s41598-021-84310-w",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.1093/gao/9781884446054.article.t2080436",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.22323/1.170.0022",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.22323/1.170.0022",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.22323/1.170.0038",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.1093/gao/9781884446054.article.t2080436",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://en.wikipedia.org/wiki/Archaeological_diving",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://en.wikipedia.org/wiki/History_of_underwater_diving",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.1093/gao/9781884446054.article.t2080436",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.22323/1.170.0022",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.1163/1874-6772_seg_a62_202_210",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.22323/1.170.0038",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.22323/1.170.0022",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.22323/1.170.0022",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.22323/1.170.0022",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.22323/1.170.0022",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.22323/1.170.0038",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.22323/1.170.0022",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.22323/1.170.0022",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.1163/1874-6772_seg_a62_202_210",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.22323/1.170.0022",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.22323/1.170.0038",
+   "kind": "cites"
+  },
+  {
+   "source": "/discovery-and-scans/",
+   "target": "https://doi.org/10.22323/1.170.0022",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "http://hdl.handle.net/1903/17429",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.22323/1.170.0018",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "http://hdl.handle.net/1903/17429",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.22323/1.170.0018",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.1016/j.rineng.2025.108632",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "http://hdl.handle.net/1903/17429",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.22323/1.170.0018",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.22323/1.170.0018",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.1016/j.rineng.2025.108632",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.22323/1.170.0018",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "http://hdl.handle.net/1903/17429",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.22323/1.170.0018",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.22323/1.170.0018",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "http://hdl.handle.net/1903/17429",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.1016/j.rineng.2025.108632",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.22323/1.170.0018",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "http://hdl.handle.net/1903/17429",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.22323/1.170.0018",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.1016/j.rineng.2025.108632",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.22323/1.170.0018",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "http://hdl.handle.net/1903/17429",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.22323/1.170.0018",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.22323/1.170.0018",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "http://hdl.handle.net/1903/17429",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.22323/1.170.0018",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.22323/1.170.0018",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "http://hdl.handle.net/1903/17429",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.22323/1.170.0018",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.22323/1.170.0018",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "http://hdl.handle.net/1903/17429",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.22323/1.170.0018",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "http://hdl.handle.net/1903/17429",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.1016/j.rineng.2025.108632",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "kind": "cites"
+  },
+  {
+   "source": "/gears-and-dials/",
+   "target": "https://doi.org/10.1016/j.rineng.2025.108632",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstruction-debates/",
+   "target": "https://doi.org/10.5281/zenodo.24387247",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstruction-debates/",
+   "target": "https://doi.org/10.5281/zenodo.24231626",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstruction-debates/",
+   "target": "https://hal.science/hal-05327885",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstruction-debates/",
+   "target": "https://doi.org/10.1017/9781108750479",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstruction-debates/",
+   "target": "https://doi.org/10.4324/9781315502571",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstruction-debates/",
+   "target": "https://doi.org/10.1353/lar.2004.0015",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstruction-debates/",
+   "target": "https://doi.org/10.1016/j.geoforum.2016.02.015",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstruction-debates/",
+   "target": "https://doi.org/10.2307/jj.5371968.5",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstruction-debates/",
+   "target": "https://doi.org/10.1332/23978821y2024d000000032",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstruction-debates/",
+   "target": "https://doi.org/10.4324/9781410604316-16",
+   "kind": "cites"
+  },
+  {
+   "source": "/reconstruction-debates/",
+   "target": "https://doi.org/10.1163/ej.9789004162648.i-308.29",
+   "kind": "cites"
+  }
+ ]
+}

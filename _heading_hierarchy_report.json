@@ -1,0 +1,493 @@
+{
+  "site_id": "l5-20261220-s4-antikythera",
+  "status": "measured",
+  "pages_read": 5,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "The_Antikythera_mechanism_bfc5fa.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How the Antikythera Fragments Reveal an Ancient Astronomical Computer",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 745,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 890,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "A shipwreck find and a corroded puzzle",
+            "position": 2086,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How X-rays and CT turned a lump into a gear train",
+            "position": 6277,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the dials and gears actually calculated",
+            "position": 13521,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Calendars, cycles and the Games",
+            "position": 15347,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "The pin-and-slot device and the Moon’s uneven speed",
+            "position": 19097,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where the reconstructions disagree",
+            "position": 22786,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Maker claims: Archimedes, Hipparchos and Rhodes",
+            "position": 31862,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Original, replica and what a visitor is seeing",
+            "position": 34781,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 40122,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Antikythera Mechanism Framed Wall Art Poster Canvas Print Picture",
+            "position": 45583,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Antikythera Mechanism Framed Wall Art Poster Canvas Print Picture",
+            "position": 49921,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Antikythera Mechanism Framed Art Pr Framed Wall Art Poster Canvas Print Picture",
+            "position": 54277,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Antikythera Mechanism Diagram – Anc Framed Wall Art Poster Canvas Print Picture",
+            "position": 58645,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 62178,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 17,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_Antikythera_mechanism_bfc5fa_antikythera_discovery_scans_004467.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How X Rays and CT Unlocked the Antikythera Fragments",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 424,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 569,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2282,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The wreck find was a corroded object, not a ready-made machine",
+            "position": 5951,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Early X-rays showed that a gear train survived inside the crust",
+            "position": 12228,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "CT turned hidden layers into countable evidence",
+            "position": 15976,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What inscriptions and surviving teeth can — and cannot — prove",
+            "position": 20475,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 25272,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Antikythera Mechanism Framed Art Pr Framed Wall Art Poster Canvas Print Picture",
+            "position": 30761,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Antikythera Mechanism Framed Wall Art Poster Canvas Print Picture",
+            "position": 35101,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Antikythera Mechanism Framed Wall Art Poster Canvas Print Picture",
+            "position": 39429,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Antikythera Mechanism Diagram – Anc Framed Wall Art Poster Canvas Print Picture",
+            "position": 43795,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 47328,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 14,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_Antikythera_mechanism_bfc5fa_antikythera_gears_dials_02d9b8.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What the Antikythera Gears Calculated About the Sky",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 877,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1022,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2287,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "One crank drove several linked gear trains",
+            "position": 8725,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why the Metonic and Callippic scales needed two calendars",
+            "position": 14687,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Olympiad display put Greek civic time on the machine",
+            "position": 21255,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Saros dial turned a 223-month cycle into eclipse prediction",
+            "position": 27036,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The pin-and-slot device modelled the Moon’s uneven speed",
+            "position": 32633,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the ratios prove, and where reconstruction begins",
+            "position": 39147,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 46247,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Antikythera Mechanism Framed Wall Art Poster Canvas Print Picture",
+            "position": 51708,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Antikythera Mechanism Diagram – Anc Framed Wall Art Poster Canvas Print Picture",
+            "position": 56074,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Antikythera Mechanism Framed Art Pr Framed Wall Art Poster Canvas Print Picture",
+            "position": 60445,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Antikythera Mechanism Framed Wall Art Poster Canvas Print Picture",
+            "position": 64785,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 68303,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 16,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_Antikythera_mechanism_bfc5fa_antikythera_reconstructions_makers_e74c81.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How Much of the Antikythera Mechanism Is Still Reconstructed?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 900,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1045,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2286,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "A dispute whose sources for this pass did not help",
+            "position": 3169,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where the Freeth and Wright gear schemes diverge",
+            "position": 14504,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What CT evidence can and cannot settle",
+            "position": 16255,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Archimedes, Hipparchos or Rhodes: testing the maker claims",
+            "position": 18546,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Replicas test mechanics, not history",
+            "position": 21173,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 22320,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Antikythera Mechanism Framed Wall Art Poster Canvas Print Picture",
+            "position": 27781,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Antikythera Mechanism Diagram – Anc Framed Wall Art Poster Canvas Print Picture",
+            "position": 32137,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Antikythera Mechanism Framed Art Pr Framed Wall Art Poster Canvas Print Picture",
+            "position": 36508,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Antikythera Mechanism Framed Wall Art Poster Canvas Print Picture",
+            "position": 40848,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 44376,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_Antikythera_mechanism_bfc5fa_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "The Antikythera Mechanism: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in The Antikythera Mechanism",
+            "position": 47,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

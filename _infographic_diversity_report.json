@@ -1,0 +1,124 @@
+{
+  "generated_at_utc": "2026-12-20T23:19:02.339347Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 4,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "The_Antikythera_mechanism_bfc5fa_index",
+      "title": "The Antikythera Mechanism: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "The_Antikythera_mechanism_bfc5fa",
+      "title": "How the Antikythera Fragments Reveal an Ancient Astronomical Computer",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "cards_grid",
+        "process_steps"
+      ],
+      "roles": [
+        "chronology",
+        "summary",
+        "process"
+      ],
+      "titles": [
+        "Antikythera Mechanism Recovery and Analysis",
+        "Scholarly Interpretations of the Mechanism",
+        "Antikythera Mechanism Functional Components"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.333,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "The_Antikythera_mechanism_bfc5fa_antikythera_discovery_scans_004467",
+      "title": "How X Rays and CT Unlocked the Antikythera Fragments",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_staircase",
+        "quadrant",
+        "earth_core"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "other"
+      ],
+      "titles": [
+        "Antikythera Mechanism Imaging Time line",
+        "Imaging Limits vs. Evidence Types",
+        "Antikythera Mechanism Evidence Layers"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.286,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "The_Antikythera_mechanism_bfc5fa_antikythera_gears_dials_02d9b8",
+      "title": "What the Antikythera Gears Calculated About the Sky",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_history",
+        "fact_box_sidebar",
+        "process_chevrons"
+      ],
+      "roles": [
+        "chronology",
+        "summary",
+        "process"
+      ],
+      "titles": [
+        "Antikythera Mechanism Input Flow",
+        "Reconstruction Evidence and Debates",
+        "Antikythera Mechanism Cycle Types"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.333,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "The_Antikythera_mechanism_bfc5fa_antikythera_reconstructions_makers_e74c81",
+      "title": "How Much of the Antikythera Mechanism Is Still Reconstructed?",
+      "infographic_count": 3,
+      "templates": [
+        "anatomy_callouts",
+        "venn",
+        "list_vertical"
+      ],
+      "roles": [
+        "taxonomy",
+        "comparison",
+        "summary"
+      ],
+      "titles": [
+        "Antikythera Mechanism Evidence Layers",
+        "Freeth vs Wright Gear Schemes",
+        "Maker Attribution Claims"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}
