@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://branchoria-sites.github.io/website-20261221_001752-antikythera-m/sitemap.xml
+Sitemap: http://antikythera-mechanism.branchoria.com/sitemap.xml
